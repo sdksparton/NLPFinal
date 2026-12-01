@@ -189,3 +189,27 @@ def test_pages_exist_and_link_resources():
     for needle in ("nltk.org", "spacy.io", "pyodide.org", "docs.netlify.com", "github.com/sdksparton/NLPFinal"):
         assert needle in resources
     assert index.count('class="tag nltk"') >= 3 and index.count('class="tag spacy"') >= 2
+
+
+# ------------------------------------------------------------- agent team
+def test_team_json_matches_repo():
+    team = json.loads((SITE / "data" / "team.json").read_text(encoding="utf-8"))
+    ids = {a["id"] for a in team["agents"]}
+    files = {p.stem for p in (ROOT / ".claude" / "agents").glob("*.md")}
+    assert ids == files and {"nltk-expert", "spacy-expert", "orchestrator", "meta-agent"} <= ids
+    skill_names = {s["name"] for s in team["skills"]}
+    assert skill_names == {p.parent.name for p in (ROOT / ".claude" / "skills").glob("*/SKILL.md")}
+    for a in team["agents"]:
+        assert a["persona"] and a["personality"] and a["job"] and a["owns"], a["id"]
+        assert a["model"] in {"opus", "sonnet", "haiku"}
+        assert set(a["skills"]) <= skill_names
+        assert a["knowledge"] and a["knowledge_with_sources"] == len(a["knowledge"]), a["id"]
+    assert all(s["agents"] for s in team["skills"])
+
+
+def test_team_page_is_linked_and_names_owners():
+    index = (SITE / "index.html").read_text(encoding="utf-8")
+    assert (SITE / "team.html").exists() and 'href="team.html"' in index
+    assert index.count('class="owner"') == 7
+    for agent in ("nltk-expert", "spacy-expert", "pyodide-engineer", "nlp-evaluator"):
+        assert f"team.html#agent-{agent}" in index

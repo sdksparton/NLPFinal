@@ -272,3 +272,51 @@ td.left, th.left { text-align: left; }
 .ent-card .bar { grid-template-columns: minmax(110px, 48%) 1fr 3ch; }
 .sent-row { align-items: start; }
 .sent-row .score { align-self: start; }
+
+/* ---------- agent team ---------- */
+:root { --opus: #ffb86b; --sonnet: #9db4ff; --haiku: #7ee0c3; }
+.m-opus { --m: var(--opus); } .m-sonnet { --m: var(--sonnet); } .m-haiku { --m: var(--haiku); }
+.owner { margin: 10px 0 0; font-size: .86rem; color: var(--muted); }
+.owner a { color: var(--both); }
+.team-strip { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 0 0 18px; padding: 14px 16px;
+  border: 1px solid rgba(255,143,216,.45); border-radius: var(--radius); background: rgba(255,143,216,.07);
+  color: var(--text); text-decoration: none; }
+.team-strip:hover { background: rgba(255,143,216,.13); }
+.team-strip > span:nth-child(2) { flex: 1 1 260px; }
+.team-strip .go { color: var(--both); font-weight: 600; white-space: nowrap; }
+.flow { display: grid; grid-template-columns: repeat(auto-fit, minmax(112px, 1fr)); gap: 8px; }
+.flow-col { border: 1px dashed var(--line); border-radius: 10px; padding: 10px; display: grid; gap: 8px; align-content: start; }
+.flow-col h3 { margin: 0; font-family: var(--pixel); font-size: .68rem; color: var(--muted); font-weight: 400; letter-spacing: .05em; text-transform: uppercase; }
+.agent-chip { display: block; border: 1px solid var(--line); border-left: 4px solid var(--m, var(--muted)); border-radius: 8px;
+  padding: 6px 9px; text-decoration: none; color: var(--text); background: rgba(255,255,255,.03); line-height: 1.25; }
+.agent-chip:hover { border-color: var(--m); }
+.agent-chip b { display: block; font-size: .95rem; }
+.agent-chip span { color: var(--muted); font-size: .76rem; }
+.chips .agent-chip { display: inline-block; }
+.owners td { vertical-align: middle; }
+.agents-grid { margin-top: 16px; }
+.agent { border-top: 4px solid var(--m); scroll-margin-top: 80px; }
+.agent:target { box-shadow: 0 0 0 2px var(--m); }
+.agent-head { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; margin-bottom: 10px; }
+.agent-head h3 { margin: 0; font-size: 1.2rem; }
+.agent .role { margin: 0; color: var(--muted); font-size: .88rem; }
+.avatar { width: 42px; height: 42px; border-radius: 10px; display: grid; place-items: center; font-family: var(--pixel);
+  font-weight: 700; font-size: 1.1rem; color: #0b0d1a; background: var(--m); }
+.model { font-family: var(--pixel); font-size: .64rem; text-transform: uppercase; color: var(--m); border: 1px solid var(--m);
+  border-radius: 6px; padding: 3px 7px 2px; }
+.agent p { margin: 0 0 10px; font-size: .93rem; }
+.agent .persona { color: #d5d9f5; font-style: italic; }
+.agent dl { margin: 0 0 10px; display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; font-size: .86rem; }
+.agent dt { color: var(--muted); } .agent dd { margin: 0; overflow-wrap: anywhere; }
+.agent .links { margin: 0; font-size: .86rem; }
+.pick { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; color: var(--muted); font-size: .9rem; margin-bottom: 12px; }
+.skill { display: grid; grid-template-columns: 1fr auto; gap: 14px; align-items: center; padding: 10px 0; border-top: 1px solid var(--line); }
+.skill:first-child { border-top: 0; }
+.skill p { margin: 3px 0 0; color: var(--muted); font-size: .88rem; }
+.shared { display: flex; flex-wrap: wrap; gap: 4px; justify-content: flex-end; max-width: 190px; color: var(--muted); font-size: .82rem; }
+.dot-agent { width: 22px; height: 22px; border-radius: 6px; display: grid; place-items: center; background: var(--m); color: #0b0d1a;
+  font-size: .68rem; font-weight: 700; font-family: var(--pixel); }
+.prompt { margin: 0; white-space: pre-wrap; font-family: ui-monospace, "Cascadia Code", Consolas, monospace; font-size: .86rem;
+  background: #0d1024; border: 1px solid var(--line); border-radius: 9px; padding: 12px; color: #d5d9f5; }
+[hidden] { display: none !important; }
+@media (max-width: 720px) { .skill { grid-template-columns: 1fr; } .shared { justify-content: flex-start; max-width: none; } }

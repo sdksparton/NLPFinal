@@ -26,6 +26,7 @@
     <a href="#explorer">Reviews</a>
     <a href="#live">Try it</a>
     <a href="#honesty">Accuracy</a>
+    <a href="team.html">Agents</a>
     <a class="nav-cta" href="resources.html">Resources</a>
   </nav>
 </header>
@@ -36,6 +37,11 @@
     <h1>What do players <em>really</em> say in game reviews?</h1>
     <p class="lede">PixelPulse reads <b id="h-count">300</b> real video game reviews. <span class="tag nltk">NLTK</span> scores the mood and finds the words and phrases that keep coming up. <span class="tag spacy">spaCy</span> finds the consoles, brands, games and people, and works out which adjective belongs to which noun. Together they tell you what players think about each part of a game.</p>
     <div class="stats" id="stats" aria-live="polite"></div>
+    <a class="team-strip" href="team.html">
+      <span class="tag both">Agent team</span>
+      <span>Behind this app is a team of <b>13 AI agents</b>, including an NLTK expert and a spaCy expert. Each panel below names its owner.</span>
+      <span class="go">Meet the team →</span>
+    </a>
     <div class="legend" aria-label="How to read the labels">
       <span><span class="tag nltk">NLTK</span> made this result</span>
       <span><span class="tag spacy">spaCy</span> made this result</span>
@@ -48,6 +54,7 @@
       <span class="tag nltk">NLTK</span>
       <h2>How do the reviews feel?</h2>
       <p class="how">VADER <code>SentimentIntensityAnalyzer</code> gives each review a compound score from -1 to +1. At +0.05 or above it is positive, at -0.05 or below it is negative.</p>
+      <p class="owner">Agent owner: <a href="team.html#agent-nltk-expert">Vada, the NLTK expert</a></p>
     </header>
     <div class="grid two">
       <div class="card">
@@ -67,6 +74,7 @@
       <span class="tag nltk">NLTK</span>
       <h2>Words and phrases that keep coming up</h2>
       <p class="how"><code>word_tokenize</code> splits the text, the <code>stopwords</code> corpus removes filler like "the" and "and", <code>FreqDist</code> counts what is left, and <code>BigramCollocationFinder</code> finds word pairs that appear together more than chance.</p>
+      <p class="owner">Agent owner: <a href="team.html#agent-nltk-expert">Vada, the NLTK expert</a></p>
     </header>
     <div class="grid two">
       <div class="card">
@@ -93,6 +101,7 @@
       <span class="tag spacy">spaCy</span>
       <h2>Who and what gets mentioned</h2>
       <p class="how">The <code>en_core_web_sm</code> model finds people, organizations and places on its own. It was never trained on game names, so an <code>EntityRuler</code> placed before the model adds three custom labels: consoles, brands and game series.</p>
+      <p class="owner">Agent owner: <a href="team.html#agent-spacy-expert">Dex, the spaCy expert</a></p>
     </header>
     <div id="ent-tables" class="grid three"></div>
     <div class="card">
@@ -119,6 +128,7 @@
       <span class="tag both">NLTK + spaCy</span>
       <h2>What players think about each part</h2>
       <p class="how">spaCy's dependency parse links an adjective to its noun ("the <b>sound</b> is <b>not that great</b>"). NLTK's VADER then scores the adjective phrase. Neither library can do this alone.</p>
+      <p class="owner">Agent owners: <a href="team.html#agent-spacy-expert">Dex, the spaCy expert</a> and <a href="team.html#agent-nltk-expert">Vada, the NLTK expert</a></p>
     </header>
     <div class="card">
       <h3>How one sentence is read</h3>
@@ -141,6 +151,7 @@
       <span class="tag both">NLTK + spaCy</span>
       <h2>Read the reviews yourself</h2>
       <p class="how">Coloured highlights are spaCy entities. The score chip is NLTK's VADER result. Aspect chips are the combined result.</p>
+      <p class="owner">Agent owners: <a href="team.html#agent-frontend-engineer">Pixel, the frontend engineer</a>, <a href="team.html#agent-spacy-expert">Dex, the spaCy expert</a>, <a href="team.html#agent-nltk-expert">Vada, the NLTK expert</a></p>
     </header>
     <div class="filters">
       <label>Search <input id="f-q" type="search" placeholder="controller, Zelda, battery..."></label>
@@ -165,6 +176,7 @@
       <span class="tag nltk">NLTK · live in your browser</span>
       <h2>Analyze your own review</h2>
       <p class="how">This box runs the same Python file the build used, <code>nlp/nltk_core.py</code>, inside your browser with Pyodide. Nothing is sent to a server. spaCy cannot run here because it has no browser build, so this part is NLTK only.</p>
+      <p class="owner">Agent owners: <a href="team.html#agent-pyodide-engineer">Wasabi, the Pyodide engineer</a> and <a href="team.html#agent-nltk-expert">Vada, the NLTK expert</a></p>
     </header>
     <div class="card live">
       <label for="live-text" class="sr">Your review</label>
@@ -188,6 +200,7 @@
       <span class="tag both">NLTK + spaCy</span>
       <h2>How accurate is it?</h2>
       <p class="how">Both libraries make mistakes. Here they are, measured.</p>
+      <p class="owner">Agent owner: <a href="team.html#agent-nlp-evaluator">Sage, the NLP evaluator</a></p>
     </header>
     <div class="grid two">
       <div class="card">
@@ -210,7 +223,7 @@
 
 <footer class="foot">
   <p><b>PixelPulse</b> · NLP final project. Data: <a id="src-link" href="https://amazon-reviews-2023.github.io/" rel="noopener">Amazon Reviews 2023, Video Games</a> (McAuley Lab). <span id="build-meta"></span></p>
-  <p><a href="resources.html">Resources and documentation</a> · <a id="repo-link" href="https://github.com/sdksparton/NLPFinal" rel="noopener">GitHub repository</a></p>
+  <p><a href="team.html">The agent team</a> · <a href="resources.html">Resources and documentation</a> · <a id="repo-link" href="https://github.com/sdksparton/NLPFinal" rel="noopener">GitHub repository</a></p>
 </footer>
 
 <script src="assets/app.js" defer></script>

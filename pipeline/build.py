@@ -327,6 +327,86 @@ def write_report(summary: dict) -> None:
 
 
 # ---------------------------------------------------------------------------
+def read_frontmatter(path: Path) -> tuple[dict, str]:
+    """Tiny reader for the frontmatter in our agent and skill files.
+
+    Handles `key: value`, JSON-quoted values and `key:` followed by `  - item`
+    lines. That is all those files use, so no YAML package is needed.
+    """
+    text = path.read_text(encoding="utf-8")
+    _, front, body = text.split("---\n", 2)
+    meta: dict = {}
+    key = None
+    for line in front.splitlines():
+        if line.startswith("  - ") and key:
+            meta[key].append(line[4:].strip())
+        elif ":" in line:
+            key, value = line.split(":", 1)
+            key, value = key.strip(), value.strip()
+            if not value:
+                meta[key] = []
+            elif value.startswith('"'):
+                meta[key] = json.loads(value)
+            else:
+                meta[key] = value
+    return meta, body
+
+
+def step_team() -> None:
+    """Write site/data/team.json from the real agent, skill and knowledge files,
+    so the Agents page always matches the repository."""
+    import re
+
+    skills = {}
+    for path in sorted((ROOT / ".claude" / "skills").glob("*/SKILL.md")):
+        meta, _ = read_frontmatter(path)
+        skills[meta["name"]] = {"name": meta["name"], "description": meta["description"], "agents": []}
+
+    def field(body: str, label: str) -> str:
+        hit = re.search(rf"\*\*{re.escape(label)}:\*\*\s*(.+)", body)
+        return hit.group(1).strip() if hit else ""
+
+    agents = []
+    for path in sorted((ROOT / ".claude" / "agents").glob("*.md")):
+        meta, body = read_frontmatter(path)
+        name = meta["name"]
+        heading = re.search(r"^# (.+?), the (.+)$", body, re.M)
+        notes = sorted(p for p in (ROOT / "knowledge" / name).glob("*.md") if p.name != "README.md")
+        sourced = sum("## Sources" in p.read_text(encoding="utf-8") for p in notes)
+        for skill in meta.get("skills", []):
+            skills[skill]["agents"].append(name)
+        agents.append(
+            {
+                "id": name,
+                "persona": heading.group(1) if heading else name,
+                "role": heading.group(2) if heading else name,
+                "model": meta.get("model", "inherit"),
+                "tools": meta.get("tools", "all tools"),
+                "personality": field(body, "Personality"),
+                "job": field(body, "Your job"),
+                "owns": field(body, "You own"),
+                "skills": meta.get("skills", []),
+                "knowledge": [p.stem for p in notes],
+                "knowledge_with_sources": sourced,
+            }
+        )
+    if len(agents) < 2 or not any(a["id"] == "nltk-expert" for a in agents):
+        sys.exit("[build] agent files are missing")
+    write_json(
+        DATA_OUT / "team.json",
+        {
+            "agents": agents,
+            "skills": sorted(skills.values(), key=lambda s: (-len(s["agents"]), s["name"])),
+            "totals": {
+                "agents": len(agents),
+                "skills": len(skills),
+                "notes": sum(len(a["knowledge"]) for a in agents),
+                "notes_with_sources": sum(a["knowledge_with_sources"] for a in agents),
+            },
+        },
+    )
+
+
 def main() -> None:
     started = time.time()
     source = json.loads(DATA_IN.read_text(encoding="utf-8"))
@@ -403,6 +483,7 @@ def main() -> None:
     write_json(DATA_OUT / "reviews.json", slim)
 
     step_browser_bundle()
+    step_team()
     write_report(summary)
     log(f"done in {time.time() - started:.1f}s")
 

@@ -16,8 +16,8 @@ PixelPulse reads 300 real video game reviews and shows:
 | Analyze your own review | **NLTK** (live) | the same Python file, running in the browser with Pyodide |
 | How accurate is it? | **NLTK + spaCy** | measured against star ratings and a hand-checked entity sample |
 
-- **Live app:** see the Netlify URL in the repository description
-- **Resources page:** `/resources.html` on the live app lists every link the project relies on
+- **Live app:** https://helpful-monstera-9853a1.netlify.app/
+- **Resources page:** https://helpful-monstera-9853a1.netlify.app/resources.html lists every link the project relies on
 
 ## How it works
 

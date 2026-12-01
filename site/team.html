@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The agent team · PixelPulse</title>
+<meta name="description" content="The 13 AI agents behind PixelPulse: what each one owns, its model, its personality, its skills and its knowledge folder.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230b0d1a'/%3E%3Cpath d='M2 9h2V7h2V5h2v6h2V3h2v6h2' stroke='%23b8ff5a' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="./"><span class="logo" aria-hidden="true"></span>PixelPulse</a>
+  <nav aria-label="Pages">
+    <a href="./">Dashboard</a>
+    <a href="./#live">Try it</a>
+    <a href="team.html" aria-current="page">Agents</a>
+    <a class="nav-cta" href="resources.html">Resources</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <p class="eyebrow">The agent team</p>
+    <h1>One project lead, <em>13 AI agents</em></h1>
+    <p class="lede">PixelPulse has a team of Claude Code agents behind it. Each agent has one job, the files it owns, a model (its brain), a personality, a set of skills, and a folder of notes taken from the official documentation. This page is generated from the agent files in the repository every time the site builds.</p>
+    <div class="stats" id="team-stats" aria-live="polite"></div>
+  </section>
+
+  <section class="panel">
+    <header>
+      <h2>How work moves through the team</h2>
+      <p class="how">The orchestrator splits a job, starts every expert whose inputs are ready at the same time, and sends the result to a reviewer. Experts in the same column work in parallel.</p>
+    </header>
+    <div class="card">
+      <div id="flow" class="flow"></div>
+      <p class="note">Why there is no backend developer or database administrator: Netlify runs Python only while it builds the site, so the results are saved as static files and there is no server to write.</p>
+    </div>
+  </section>
+
+  <section class="panel">
+    <header>
+      <h2>Who owns each part of the app</h2>
+      <p class="how">Every panel on the dashboard has an owner. NLTK work always goes to the NLTK expert and spaCy work to the spaCy expert, so it is always clear which library made a result.</p>
+    </header>
+    <div class="card"><div id="owners"></div></div>
+  </section>
+
+  <section class="panel">
+    <header>
+      <h2>Meet the agents</h2>
+      <p class="how">Opus for jobs where a wrong judgement spreads to everyone, Sonnet for specialist building work, Haiku for short rule-following jobs.</p>
+    </header>
+    <div class="seg" role="group" aria-label="Filter by model" id="model-filter">
+      <button data-model="" class="on">All</button>
+      <button data-model="opus">Opus</button>
+      <button data-model="sonnet">Sonnet</button>
+      <button data-model="haiku">Haiku</button>
+    </div>
+    <div id="agents" class="grid three agents-grid"></div>
+  </section>
+
+  <section class="panel">
+    <header>
+      <h2>Shared skills</h2>
+      <p class="how">A skill is a short written procedure. Agents that share a skill do that step the same way. Pick an agent to see its skills.</p>
+    </header>
+    <div class="card">
+      <label class="pick">Show skills for
+        <select id="skill-agent"><option value="">every agent</option></select>
+      </label>
+      <div id="skills" class="skill-list"></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <header>
+      <h2>Talking to the team</h2>
+      <p class="how">Open the repository in Claude Code and call an agent by name. Each agent reads its knowledge folder before it answers.</p>
+    </header>
+    <div class="grid two">
+      <div class="card"><h3>The whole team</h3><pre class="prompt">@agent-orchestrator Add a panel that compares verified and unverified reviews. Use the NLTK expert for the sentiment and have QA test it.</pre></div>
+      <div class="card"><h3>One expert</h3><pre class="prompt">@agent-spacy-expert Why was "Heavensward" tagged as a person, and how would you fix it?</pre></div>
+      <div class="card"><h3>A measurement</h3><pre class="prompt">@agent-nlp-evaluator Re-run the entity spot check after the last EntityRuler change and report before and after.</pre></div>
+      <div class="card"><h3>A new teammate</h3><pre class="prompt">@agent-meta-agent Create an agent that owns a new "compare two games" page, with its skills and a knowledge folder.</pre></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p><b>PixelPulse</b> · NLP final project · <a href="./">Dashboard</a> · <a href="resources.html">Resources</a> · <a href="https://github.com/sdksparton/NLPFinal/tree/main/.claude/agents" rel="noopener">Agent files on GitHub</a></p>
+</footer>
+<script src="assets/team.js" defer></script>
+</body>
+</html>
