@@ -1,0 +1,2409 @@
+{
+ "source": "Amazon Reviews 2023, Video_Games category (McAuley Lab, UCSD)",
+ "source_url": "https://amazon-reviews-2023.github.io/",
+ "citation": "Hou et al., 2024. Bridging Language and Items for Retrieval and Recommendation. arXiv:2403.03952",
+ "seed": 1337,
+ "count": 300,
+ "reviews": [
+  {
+   "rating": 2,
+   "title": "Left sticky mess on my switch",
+   "text": "It fit the screen just fine and is doing what you would expect. But the stickers that hold everything still until you get the screen on left a sticky mess all over the switch. Rubbing alcohol just moved it around. #annoyed",
+   "year": 2017,
+   "verified": true,
+   "id": 1
+  },
+  {
+   "rating": 2,
+   "title": "Stop working about 1 year and a half",
+   "text": "I have a lot of gaming mice at home, and this one is the best in precision and the shape fitted perfectly in my hand. That is, until 1 year and a half later, it just randomly disconnected and no longer work. Basically the least longevity mouse in my collection. I have mice that are around 10 years and still rocking. Dust and sweat is quick to gather with this one (might contributed to its lack luster longevity), though I did vacuumed, blew the dust out, and clean for maintenance. Debating whether or not to get another one again simply for the shape.",
+   "year": 2021,
+   "verified": true,
+   "id": 2
+  },
+  {
+   "rating": 1,
+   "title": "Just Dissapointing.",
+   "text": "I bought this game after a disappointing Halo 5 experience. I am just as disappointed with this game. A campaign would have been nice (I can't complain since I knew it did not have one when I bought it.) The game is beautiful, but really just boring. There just does not seem to be much there. I'd wait for it to go in the 20 dollar bargain bin.",
+   "year": 2016,
+   "verified": false,
+   "id": 3
+  },
+  {
+   "rating": 2,
+   "title": "Combat disappoints",
+   "text": "I was hoping for a \"deep rpg\" combat system but basically you setup scripts for your team to follow and then they battle automatically in real time. You can change things up during combat but all you are doing is picking another automated script. Ugh. It doesnt help that you are very very limited what abilities you can give these characters over the course of the game. And for equipment there is astonishingly little to choose from. There is a long epic story for those who like stories. But as an actual RPG? Not much here sadly.",
+   "year": 2012,
+   "verified": true,
+   "id": 4
+  },
+  {
+   "rating": 4,
+   "title": "Very entartaining!",
+   "text": "It's not as \"in-depth\" as the juggernaut's version but it's still a very well made football/soccer game. It does what it's supposed to do as far as being an entertaining and fun portable game.",
+   "year": 2014,
+   "verified": true,
+   "id": 5
+  },
+  {
+   "rating": 5,
+   "title": "great",
+   "text": "Came very fast. It was as described. I was happy to get it and my grandson was thrilled to have it.",
+   "year": 2013,
+   "verified": true,
+   "id": 6
+  },
+  {
+   "rating": 3,
+   "title": "Bummer, had higher hopes.",
+   "text": "I have to admit, this game was somewhat of a let down. I haven't played a Mario game in awhile but I expected more from this one. Watching a few youtube videos prior to purchasing, made me think it was a lot more fun than it actually is. The graphics are really cool though. I agree with another reviewer though...it feels like you're playing mini games. C'mon, the Olympics are the big games! Disclaimer, I am a 46 year old adult so this is JMO. I do have another \"gamer\", my daughter who is 11, but she has not yet played this. I know she'll love the equestrian portion, but not so sure about the rest.",
+   "year": 2015,
+   "verified": true,
+   "id": 7
+  },
+  {
+   "rating": 1,
+   "title": "Screwdriver did not work!",
+   "text": "Cant unscrew the screws cause the screwdriver is not small enough to unscrew them. Super disappointed! Might have to buy an extra tool set to get this done.",
+   "year": 2018,
+   "verified": true,
+   "id": 8
+  },
+  {
+   "rating": 5,
+   "title": "awesomely comfortable keyboard and mouse for extended play",
+   "text": "Purchased product for a custom gaming computer....just the changing colors on the mouse up the cool factor. Both mouse and keyboard are perfect for extended use. Anti-fatigue is good for both.",
+   "year": 2019,
+   "verified": true,
+   "id": 9
+  },
+  {
+   "rating": 2,
+   "title": "Strip doesn't sit in the right place",
+   "text": "I wanted to like these, they just aren't quite right. The pros first. They hand grips are very comfortable, the riges allow for good circulation and help keep my hands from getting sweaty. The fir on the controller is snug and doesn't move around at all. The downside is that the strap doesn't sit right on my hand. It's too far forward and so it never feels secure. I can also see that they will not last long term. The material is too thin and it will tear. I'm sending these back, they might be right for someone but just not for me",
+   "year": 2023,
+   "verified": true,
+   "id": 10
+  },
+  {
+   "rating": 5,
+   "title": "Prompt delivery",
+   "text": "Happy with the price, was not ripped off like you can be from other vendors. Bought for my son as a gift.",
+   "year": 2013,
+   "verified": true,
+   "id": 11
+  },
+  {
+   "rating": 4,
+   "title": "Worth it if u like racing",
+   "text": "I didn't know if this extra would be worth it but if you like Mario cart type racing this extra land is worth it. There is some driving in the toy box of course but this adds a lot more and has multiple options",
+   "year": 2016,
+   "verified": true,
+   "id": 12
+  },
+  {
+   "rating": 3,
+   "title": "Just Okay",
+   "text": "This game is not bad and it's not the best either. It's not a game that I would choose over any of the other kinect games that I have. There's nothing really much to say about it.",
+   "year": 2012,
+   "verified": false,
+   "id": 13
+  },
+  {
+   "rating": 1,
+   "title": "Do NOT buy",
+   "text": "I bought this headset and it never work properly. I asked for a refund and Amazon stopped messaging me. Fork up the extra money and buy a new one from their website. The headset picks up TV/radio signals near by and the microphone never stop crackling. I can't even use this headset, never have been able to keep it on for long than 5 minutes without the crackling becoming overwhelming. Seriously, do not buy this.",
+   "year": 2016,
+   "verified": true,
+   "id": 14
+  },
+  {
+   "rating": 5,
+   "title": "Works great , makes game play more fun.",
+   "text": "Like the controller. Bought this to play sky rim on the PC... Makes the game much more fun. Setup was easy and once installed the game saw it with no problems. The only way to play sky rim on the PC.",
+   "year": 2011,
+   "verified": true,
+   "id": 15
+  },
+  {
+   "rating": 5,
+   "title": "Better than expected",
+   "text": "It works great with my Chromebook & is definitely ergonomically correct for comfort. Definitely recommend this Wireless Computer Mouse!",
+   "year": 2022,
+   "verified": true,
+   "id": 16
+  },
+  {
+   "rating": 1,
+   "title": "Garbage sound quality. Do not buy.",
+   "text": "Garbage junk, tinny non existent bass, and the only way to correct this lackluster sound is with EQ software using the included USB dongle, which after i plugged in, would not give me any sound on the headphones. There was also no Y splitter cable included so I cannot use this headphone + mic with my desktop. Buyer beware.",
+   "year": 2017,
+   "verified": true,
+   "id": 17
+  },
+  {
+   "rating": 2,
+   "title": "Too much flex",
+   "text": "Not sturdy enough for warthog joystick. The mount isnt rigid enough, and it will flex side to side under load. Might be acceptable to some, but not for me. This mount would work better for a joystick that didnt have heavy movement resistance.",
+   "year": 2019,
+   "verified": true,
+   "id": 18
+  },
+  {
+   "rating": 4,
+   "title": "Okay",
+   "text": "These screen protectors do their job. Avoid using the little cloth to wipe your screen because it drops lint/dust which further complicates proper application. Otherwise they work well. NOTE: They do a good job of protecting from water damage as well because I've spilled drops on my screen by mistake and the water didn't seep through the screen protector.",
+   "year": 2013,
+   "verified": true,
+   "id": 19
+  },
+  {
+   "rating": 4,
+   "title": "changed my mind",
+   "text": "This game is addictive even though it winds up being kind of simple compared to starcraft and warcraft, I'm playing story mode and it's the only game I've played for three days now, this game gets lousy reviews from some but as I said if you take it for what it is, it's kind of pretty fun.",
+   "year": 2012,
+   "verified": true,
+   "id": 20
+  },
+  {
+   "rating": 1,
+   "title": "Doesn't work!!!",
+   "text": "Don't buy from this company. I bought this for my daughter for Christmas. It constantly turns off on its own and doesn't charge. Crap product! With how much money I spent on this and the rush delivery I had to pay to get it in time makes me mad that it doesn't work. They are trying to get me to pay to ship it back and it cost $105 to do it. I won't be paying for it. They are scammers!!!! They said its too expensive to ship but if I ship it they will reimburse me... Please explain to me how that makes any sense. Don't trust this company. Their product is counterfeit.",
+   "year": 2013,
+   "verified": true,
+   "id": 21
+  },
+  {
+   "rating": 5,
+   "title": "Gets the job done",
+   "text": "These feel almost identical to the old Sega controllers I used to play on as a kid at my grandmas house, and have been working perfectly on the old Sega Genesis I just bought on eBay. Functionally they are perfect, they are obviously not originals, so they might not mean much to a collector. But if you're wanting to play some retro games, these get the job done.",
+   "year": 2021,
+   "verified": true,
+   "id": 22
+  },
+  {
+   "rating": 2,
+   "title": "And I did this because SIMS 4 isn't looking good. Please somebody tell me why is it that ...",
+   "text": "(Whine-Whine) You know no matter that I've bought all the expansion packs (blah blah) THIS JUST ISN'T THE SIMS 2! And I did this because SIMS 4 isn't looking good. Please somebody tell me why is it that when a company has a good thing (SIMS 2) they just cant improve on it. Or better yet ask their customers what worked and what didn't! To me the SIMS 3 is way more work than I want to put into a game! I just want to play it, build buildings, watch my babies grow into toddlers etc. Now a lot of the concepts of S3 were good! But needs work! Graphics are cool, Concept cool, Execution (thumbs down).",
+   "year": 2014,
+   "verified": true,
+   "id": 23
+  },
+  {
+   "rating": 1,
+   "title": "A Pain to Play",
+   "text": "I bought this game for $15 at Wal-mart. Clearly I wasted my money. My daughter is 6 and can play many Wii games on her own. She plays Wii Fit Plus really well so naturally I thought it would be fun to get her a Fit game for kids. This game was too difficult for her to play and she proclaimed that it isn't much fun anyways. It is supposed to work with the Wii Balance board but it certainly does not work very well - if at all. Since then, I have read reviews of people buying the game for $10 at Costcos and honestly, I wouldn't recommend paying that much for it.",
+   "year": 2011,
+   "verified": false,
+   "id": 24
+  },
+  {
+   "rating": 3,
+   "title": "Not scary...at all.",
+   "text": "I bought a 360 for this. It couldn't be less scary. I've put only a few hours into it, but I haven't jumped once. It's lost that RE edge.",
+   "year": 2009,
+   "verified": false,
+   "id": 25
+  },
+  {
+   "rating": 1,
+   "title": "It Eats Batteries!",
+   "text": "I have used a 'shark' like mouse for the last few years. I have bought this type of mouse before and at this price point. This mouse burns thru batteries about every 3 weeks. The previous models from other manufacturers and at the same price point lasted 6 months or more. I'm trying to return it. I'll buy another from someone else. I guess the LED staying on constantly eats batteries.",
+   "year": 2020,
+   "verified": true,
+   "id": 26
+  },
+  {
+   "rating": 4,
+   "title": "It's worth it",
+   "text": "This is the game that came out before World of Outlaws and it's just as much fun. I've had WoO for years and wish I'd gotten this one first but just for the progression of the racing classes. The graphics are a little lacking but the action is good and is typical Ratbag which is a good deal as far as I'm concerned.",
+   "year": 2009,
+   "verified": true,
+   "id": 27
+  },
+  {
+   "rating": 3,
+   "title": "I had intended to use it with students. That ...",
+   "text": "I had intended to use it with students. That didn't work so it's ok to use on the home computer.",
+   "year": 2014,
+   "verified": true,
+   "id": 28
+  },
+  {
+   "rating": 2,
+   "title": "Buggy, unusable",
+   "text": "This was a great flight stick for about three weeks. Now though it randomly disconnects from my computer and recenters wherever it happened to be at the time. Functionally this means I'll be flying along and then suddenly start an irreversible roll to the right until I die. On top of that, I've run into several compatibility issues using the X52 alongside my Corsair keyboard. It's a cool joystick, and I wish it worked, but I'm tired of trying so I'm calling it: this joystick is garbage. Buy something else.",
+   "year": 2020,
+   "verified": true,
+   "id": 29
+  },
+  {
+   "rating": 4,
+   "title": "Very fun",
+   "text": "This is a fun game. I love how you feel like your actually driving a tank. It's not overly difficult however I do dislike that you have only a certain amount of lives b4 having to restart. I get severe motion sickness with most psvr games and this one is one of them however I take a dramamine a hr b4 game play and am good to go.",
+   "year": 2018,
+   "verified": true,
+   "id": 30
+  },
+  {
+   "rating": 2,
+   "title": "Cheap plastic",
+   "text": "this product is made for looks and the keys don't click very well. This mouse is ok.... just get something else with a full size keyboard.",
+   "year": 2021,
+   "verified": false,
+   "id": 31
+  },
+  {
+   "rating": 2,
+   "title": "... used it for 1 week and it fell apart like the adhesive just disappeared",
+   "text": "Son used it for 1 week and it fell apart like the adhesive just disappeared. Am going to try to re-glue it and hope for the best",
+   "year": 2017,
+   "verified": true,
+   "id": 32
+  },
+  {
+   "rating": 5,
+   "title": "Works without problems.",
+   "text": "Works with my Japanese Dreamcast. Information is displayed correctly through the VMU LCD screen.",
+   "year": 2019,
+   "verified": true,
+   "id": 33
+  },
+  {
+   "rating": 1,
+   "title": "Boring and Wasit Of Money",
+   "text": "Bad Game! No Fun, graphics are not that great. It is WAY over priced! Moves too slow and doesn't give much time to answer. Just boring and Flat! Waist of money!!!!!! Talk about disappointing...",
+   "year": 2017,
+   "verified": false,
+   "id": 34
+  },
+  {
+   "rating": 1,
+   "title": "Horrific controls/terrible port",
+   "text": "The controls for this game ruined any sort of enjoyment that could possibly be had. On PC this game may be fantastic I don't know but on PS4 it's an abysmal waste of time and money. Especially considering it's a monthly subscription game.",
+   "year": 2020,
+   "verified": false,
+   "id": 35
+  },
+  {
+   "rating": 3,
+   "title": "Sturdy and well built, but at the same time kinda cheap.",
+   "text": "This shifter does work as intended, and feels sturdy. The metal is weighty, and the shifter is very clicky. There is no doubt when you have up or downshifted. The problem is that it just doesn't feel like it is of super high quality, even if it's sturdy. I also hate how high up the shifter is, I'd expect the shifter to be about half the height it is. It doesn't put your hand in a good spot to shift it, and it feels like it was designed to be grabbed, rather than to hold it at the top. Just not great design honestly. Do I recommend it? Not particularly? It works, but I'd rather have an used G27 shifter with the H pattern and sequential mode.",
+   "year": 2021,
+   "verified": false,
+   "id": 36
+  },
+  {
+   "rating": 1,
+   "title": "Dumb!",
+   "text": "This is a very stupid game. Even the grandchildren hate it . Do not waste your money on this one. We are sorry we did.",
+   "year": 2012,
+   "verified": true,
+   "id": 37
+  },
+  {
+   "rating": 2,
+   "title": "Worked great for a little while",
+   "text": "Worked great for about 3 months. Broken now. When the \"X\" button is pressed, the screen scrolls as if a trigger was pressed.",
+   "year": 2020,
+   "verified": true,
+   "id": 38
+  },
+  {
+   "rating": 5,
+   "title": "Perfect and priced right!",
+   "text": "These wheels are lightweight, easy to use, and look just like the Wii-branded wheels. They definitely improve the gaming experience for Mario Kart, and the kids love them! Save your money and buy these instead of Wii brand wheels. You won't be sorry!",
+   "year": 2017,
+   "verified": true,
+   "id": 39
+  },
+  {
+   "rating": 1,
+   "title": "No Adapter",
+   "text": "I asked this question on June 30 before purchasing and this is the answer I received. Question:Can you plug this into a wall plug adapter and charge the quest? Answer:Hey, using the Link cable with the included power adapter would work for charging. By Oculus Support MANUFACTURER on June 30, 2020. It does not come with a power adapter.",
+   "year": 2020,
+   "verified": true,
+   "id": 40
+  },
+  {
+   "rating": 2,
+   "title": "Doesn't charge on the dock.",
+   "text": "This charges the switch but does not charge it while on the dock or transfer to the tv. They should tell you this.",
+   "year": 2018,
+   "verified": true,
+   "id": 41
+  },
+  {
+   "rating": 3,
+   "title": "My issue is almost the opposite of what other say ...",
+   "text": "My issue is almost the opposite of what other say. It holds the games but if you take the game out about 3 times it then does not hold it but barely so hold it upside down with that game and out it comes but it still works enough",
+   "year": 2015,
+   "verified": true,
+   "id": 42
+  },
+  {
+   "rating": 2,
+   "title": "Way too small",
+   "text": "This little controller works, but it's way too small making it hard to hit the right buttons. It also doesn't have all of the controls on it.",
+   "year": 2020,
+   "verified": false,
+   "id": 43
+  },
+  {
+   "rating": 5,
+   "title": "Great family fun!!!",
+   "text": "I purchased this as a present for my 10yo son who used to enjoy Mario Cart. This game is super fun to play and is something we can do as a family. It's easy enough to understand. For those of us who don't play video games there is definitely a learning curve on using the controls to get the cars to do what we want. It gave my son an opportunity to teach me something and demonstrate his compassion to me for my consistent last place finish. I will get the hang of this soon because it is VERY FUN!!!",
+   "year": 2017,
+   "verified": true,
+   "id": 44
+  },
+  {
+   "rating": 5,
+   "title": "A must-have upgrade over the built-in V-MODA inline microphones.",
+   "text": "The inline microphone that comes with the V-MODA M-100 and LP2 is utterly terrible. However, this upgrade makes all the difference. V-MODA would be better off if they just didn't include a microphone in those original headsets and just required customers to upgrade to this boom-mic instead. My only nitpick is that the inline volume and mute dongle is inelegant and clunky. I'm surprised the controls are so ugly compared to the elegant inline controls of V-MODA's other products.",
+   "year": 2016,
+   "verified": true,
+   "id": 45
+  },
+  {
+   "rating": 2,
+   "title": "Best worst playstation headset.",
+   "text": "I hate these headphones but not all of the 3D audio and surround features are supported by 3rd party headphones so here we are. Super uncomfortable and give you both headache and ear ache after long stretches of gaming (over 1 hour). The integration and ease of setup is really the only benefit.",
+   "year": 2019,
+   "verified": true,
+   "id": 46
+  },
+  {
+   "rating": 3,
+   "title": "Fine game, but kids just don't like it as much",
+   "text": "My kids - boys ages 7 and 9 - like soccer but for some reason neither they nor the neighbor kids have gotten into this game. It seems to have all the bells and whistles and noises and spectacle, but they just haven't enjoyed it as much as some other games. Not sure why exactly - but sometimes some games have a little extra magic to them and others don't.",
+   "year": 2011,
+   "verified": true,
+   "id": 47
+  },
+  {
+   "rating": 3,
+   "title": "Worked great at first then started acting up",
+   "text": "At first I was skeptical of the price, then I figured it really was great for the price, and lastly it started randomly sending button presses (or not) whenever it wanted to. I really wanted to like this. Fit and finish, quality of the buttons/sticks, and ergonomics were all ok (ergonomics is largely defined from the designs this copies). A $50 controller this is not. Then again, I loved it until the random interactions, which now kinda make this trash.",
+   "year": 2020,
+   "verified": false,
+   "id": 48
+  },
+  {
+   "rating": 2,
+   "title": "A game hobbled by its creators",
+   "text": "Just Case 2 was a blast to play. This game can be fun at times, but is hobbled by poor decisions and bugs. Although this is a single player game it requires a connection to Square Enix servers that frequently drop. Then there are the numerous Playstation 4 bugs that cause the application to quit (and you loose your progress). Finally, the graphics are so slow in some places you feel like you are playing in slow motions. Any amount of joy you get with this game is short-lived. I'd suggest waiting a year or two and pick this up on a sale or in the bargain bin. Simply not worth even the sale price of this game.",
+   "year": 2015,
+   "verified": true,
+   "id": 49
+  },
+  {
+   "rating": 2,
+   "title": "Wasn't satisfied at all.",
+   "text": "I'm just now writing this review because it took me this long to accept how bad this game is. Visually, it's amazing and sound wise it's incredible, but the poor controls and glitchy play killed the entire experience for me! I didn't even make it an hour into the campaign before uninstalling",
+   "year": 2017,
+   "verified": true,
+   "id": 50
+  },
+  {
+   "rating": 4,
+   "title": "Bought for pacman",
+   "text": "I bought this only for pacman. The Pacman is not as fun as the old nintendo version. The directional pad isnt as responsive as it is on other games. Overall i love pacman and this is a fun game",
+   "year": 2016,
+   "verified": true,
+   "id": 51
+  },
+  {
+   "rating": 4,
+   "title": "Value for money",
+   "text": "It feels a bit cheap and very lightweight but its a good buy, using it on my laptop to play Resident Evil. Works great. A pitty it doesn't come with a usb c plug for my phone. That's why i originally bought it. But works great on my laptop",
+   "year": 2022,
+   "verified": true,
+   "id": 52
+  },
+  {
+   "rating": 5,
+   "title": "I love the game.",
+   "text": "Great game for young kids. I liked it too. Great graphics. Had the game in two days. Excellent condition and packaging correct.",
+   "year": 2013,
+   "verified": true,
+   "id": 53
+  },
+  {
+   "rating": 5,
+   "title": "It's fantastic!",
+   "text": "I am so thrilled with this! The design is crisp, textured, and vibrant! The slots firmly hold cartridges, but they are easy enough to remove. The magnetic seal is sturdy enough to grib once edge and wave it without the case opening. Seriously quality product!",
+   "year": 2022,
+   "verified": true,
+   "id": 54
+  },
+  {
+   "rating": 2,
+   "title": "Nice lights but poor functionality",
+   "text": "It was good for the first few days but then the keys started getting stuck by whatever plastic or screw that's propping them up. I tried breaking in the keys to loosen them up to no avail. Only positive is the nice light up feature.",
+   "year": 2019,
+   "verified": true,
+   "id": 55
+  },
+  {
+   "rating": 3,
+   "title": "Won't work with extended storage, at least for me it didn't",
+   "text": "I like the stability of the stand over the one that comes with the console, however the USB function is useless to me because my extended storage USB 3.0 SSD would not connect to the PS5. I used the front port which is designated as the \"transmission port\" in the instructions. I assumed \"data interface\" meant hard drive support. Maybe my Western Digital My Passport SSD is just incompatible with this hub for some reason. In any case I had to re-connect my extended storage to the rear USB port so now this hub is just a stand. Glad I didn't pay for it.",
+   "year": 2022,
+   "verified": false,
+   "id": 56
+  },
+  {
+   "rating": 1,
+   "title": "Grrr",
+   "text": "Does NOT work with PC. It fits the cot roller but is not recognized. Also is grey and not black.",
+   "year": 2016,
+   "verified": true,
+   "id": 57
+  },
+  {
+   "rating": 1,
+   "title": "Buyer beware!",
+   "text": "Did not work. I'm sure it was downloaded several times. Seller should at least make sure it works.",
+   "year": 2019,
+   "verified": true,
+   "id": 58
+  },
+  {
+   "rating": 3,
+   "title": "Better than the 1st party remote, but that says basically nothing.",
+   "text": "Seems to be more responsive than the first party Xbox One remote, but the build quality is definitely worse. Xbox home button is twisted in my unit, which kills my OCD. At least this one has the ABXY buttons.",
+   "year": 2016,
+   "verified": true,
+   "id": 59
+  },
+  {
+   "rating": 1,
+   "title": "Completely worthless",
+   "text": "The red one doesn't work at all, and the grey one legitimatley took a full 8 hours to charge my phone, and was hot to the touch after.",
+   "year": 2019,
+   "verified": true,
+   "id": 60
+  },
+  {
+   "rating": 4,
+   "title": "Looks good",
+   "text": "Decent quality looks like the picture and pretty easy to put on, this only covers the face of what's shown in the pictures.",
+   "year": 2019,
+   "verified": true,
+   "id": 61
+  },
+  {
+   "rating": 1,
+   "title": "Almost Burned My House Down",
+   "text": "My first review of this product was an excellent one. However, just recently, our home almost caught fire due to the system catching fire. The connection from the power cord (female end) to the systems (male end) literally melted. It left a gaping hole on the back of the playstation. I can't seem to get in contact with the seller Laser Direct Distribution and am out of options. I am 2 months away from a full year since date of purchase and I need answers NOW!!!",
+   "year": 2020,
+   "verified": true,
+   "id": 62
+  },
+  {
+   "rating": 5,
+   "title": "Great stand",
+   "text": "Fits perfectly. I'd rather have the machine this way, saves space in my game room. This was the perfect solution! Solid purchase!",
+   "year": 2019,
+   "verified": false,
+   "id": 63
+  },
+  {
+   "rating": 5,
+   "title": "Great fun for all!",
+   "text": "There is a game here for everyone. We bought the set of \"parts\" to use with the various sports and it's something great for those long winter days, when it's so cold you don't want to go outside, but still want to get your exercise!",
+   "year": 2013,
+   "verified": true,
+   "id": 64
+  },
+  {
+   "rating": 4,
+   "title": "Good Value",
+   "text": "Good set. They do the job at a good value! There more expensive headsets available, but these have good sound quality and it's all I need.",
+   "year": 2014,
+   "verified": true,
+   "id": 65
+  },
+  {
+   "rating": 5,
+   "title": "Awesome, dont believe the hate",
+   "text": "Despite all the hate, I'm actually having a ton of fun with it. So much exploring and looting. I LOVE it",
+   "year": 2018,
+   "verified": true,
+   "id": 66
+  },
+  {
+   "rating": 3,
+   "title": "Ok, lots of bugs and visual glitches",
+   "text": "Ok game, lots of bugs and glitches. Was surprised to see this as a final product, feels like it was not tested much before release or it was rushed out the door. If you can get it cheap it might be worth it.",
+   "year": 2011,
+   "verified": true,
+   "id": 67
+  },
+  {
+   "rating": 3,
+   "title": "Same game, some updates",
+   "text": "I love Kirby epic yarn so when I saw the Kirby Extra Epic yarn I had to buy it right away. I am disappointed that this is the EXACT same game as the Wii version but with different abilities that were missing from the original game. Still one of my favorite games but I think Nintendo is getting lazy. They just reproduce old games with a shiny new wrapper and a few new tricks and it costs $40. Well played Nintendo, well played. Also, this game is not 3D.",
+   "year": 2019,
+   "verified": true,
+   "id": 68
+  },
+  {
+   "rating": 5,
+   "title": "Price bumps it up from 4 stars",
+   "text": "*it fits TWO wired Retro-bit 6 button controllers. Yes, the ones with the 8 ft cables. Plus, a cut-out area for the console, and the factory hdmi and power supply fit it the lid pouch. warning: the stock 3 button controllers won't fit great simple case with good stamp-cut foam padding",
+   "year": 2021,
+   "verified": true,
+   "id": 69
+  },
+  {
+   "rating": 1,
+   "title": "Not a steel book!",
+   "text": "This is a rip off, it's a sleeve to fit your switch game into…and not even a good sleeve at that! The game barely fits you have to open the thing little by little, Make sure you don't want to play your copy for a while since taking it out is another mission all on its own. I would return it for false advertisement but I like how it looks on my switch collection, I'm a sucker for the console..However you don't have to be. Skip on this one, Or sue for false advertisement. One of the 2 😂",
+   "year": 2022,
+   "verified": true,
+   "id": 70
+  },
+  {
+   "rating": 1,
+   "title": "won't be issued a refund",
+   "text": "I was on the phone with customer service for over an hour, and all he would repeat to me is that in the agreement, refunds cannot be given after you buy the game. Save your money, I've had tons of problems anywhere from graphics lagging when I'm well above the sys requirements, to losing my session every time I play, to sync errors and losing the progress I've made. So if I can't get my money back, I'm going to put you on blast. It's a very unethical way to treat someone who dropped serious money for this game, I'm going to find every outlet I can that rates this game, and share my experience. I'll think twice before buying ANYTHING from EA.",
+   "year": 2013,
+   "verified": false,
+   "id": 71
+  },
+  {
+   "rating": 5,
+   "title": "Love this thing!",
+   "text": "I hate how the switch with the joycons feel like it will break in my hands. This makes it sturdy enough that I don't have to worry.",
+   "year": 2022,
+   "verified": true,
+   "id": 72
+  },
+  {
+   "rating": 4,
+   "title": "Necessary Evil",
+   "text": "This was the cheapest option for installing Homebrew on firmware 4.3. Surprisingly, it is pretty fun, and I find myself wanting to play it through. It is one of those games where you can't die, but just lose your lego pieces (coins if it were Mario). That's kind of weak, but I guess to make it easier for kids...not sure if we should be coddling the younger generation, though. I was a pro gamer when I was a kid (not anymore, though, but still not bad), but twice I got stuck in this game where I just couldn't figure out what they wanted me to do. Still fun, though.",
+   "year": 2011,
+   "verified": true,
+   "id": 73
+  },
+  {
+   "rating": 2,
+   "title": "Stopped Working",
+   "text": "Stopped working randomly, I thought it was dead so I charged it, however no change. I turned it on and off and back on again and it still didn't turn on. The red led is on when charging but the mouse doesn't work. It was a very nice mouse in the beginning but sadly malfunctioned. I only got 2 1/2 weeks of use out of it.",
+   "year": 2022,
+   "verified": true,
+   "id": 74
+  },
+  {
+   "rating": 3,
+   "title": "Good Product",
+   "text": "I needed a decent pair of headphones and mic. I searched for PC compatible. This item came up read a couple reviews, thought i read that they are PC compatible they ARE NOT PC compatible!! They seem to be made well, and kids like them for there xBox! But not what i had intended the purchase for.",
+   "year": 2014,
+   "verified": true,
+   "id": 75
+  },
+  {
+   "rating": 4,
+   "title": "Very good product",
+   "text": "The only downside is you have to be very careful with charging the keyboard. The connection inside is on the loose side. But over all looks and works great.",
+   "year": 2022,
+   "verified": true,
+   "id": 76
+  },
+  {
+   "rating": 5,
+   "title": "The latest in my favorite video game series.",
+   "text": "My favorite video games have been the Pikmin series, so it was going to be hard to disappoint me with this game. It really does not add a lot of new gameplay aspects, in my opinion, but I enjoyed the game anyway. One downside is that it does not take long to get through the game, but my boys have continued to play using the multiplayer mode (something I've never gotten into). Don't know why it took so long to come out, and this game alone will not 'save' the Wii U, but it was fun. I'm not much of a gamer any more, but I took time to play this one.",
+   "year": 2013,
+   "verified": true,
+   "id": 77
+  },
+  {
+   "rating": 2,
+   "title": "Darksiders 2 ps4",
+   "text": "Good game to play take's a lot of thinking but it's fun to play. If the game does freeze up just push the option button then 0 button and then it will work right where you was. Game crashes \"A LOT\",",
+   "year": 2016,
+   "verified": false,
+   "id": 78
+  },
+  {
+   "rating": 1,
+   "title": "This game didnt even start....",
+   "text": "I still havent been able to play with it. When i made the purchase, i didnt know that it was a refurbish game. I though that SONY was selling it to me directly, but that wasnt the case. Now i have a game tjat is completely damaged and without even using it.",
+   "year": 2012,
+   "verified": true,
+   "id": 79
+  },
+  {
+   "rating": 2,
+   "title": "Boring",
+   "text": "So as a 45 year old new gamer just for fun this game is just ok not much to it no real quest, as my son 14 he beats this game in just minutes and he is not a gamer. Graphics poor",
+   "year": 2016,
+   "verified": true,
+   "id": 80
+  },
+  {
+   "rating": 2,
+   "title": "Overpaid for remastered Modern Warfare..",
+   "text": "Christmas gift and as expected and as many report...my son only wanted the Modern Warfare. Infinite Wars is garbage.",
+   "year": 2017,
+   "verified": true,
+   "id": 81
+  },
+  {
+   "rating": 4,
+   "title": "My son loves it!",
+   "text": "This was a great buy. My son absolutely loves it!! He is a fan of the fortnite game and loved that this switch had it on as a skin.",
+   "year": 2021,
+   "verified": true,
+   "id": 82
+  },
+  {
+   "rating": 1,
+   "title": "Get what you pay for",
+   "text": "This is cheap VR. Field of vision is just too small. Everything but center is blurry. Kids were excited for Christmas, but this was so disappointing. They don't use it at all. Cheap for a reason.",
+   "year": 2023,
+   "verified": true,
+   "id": 83
+  },
+  {
+   "rating": 3,
+   "title": "Disapppointed but still useful.",
+   "text": "It would be perfect... if only I could turn up the volume! Half the time I can't hear what anyone is saying because of the action on the tv! It turns up about 3 notches... and it's simply not enough",
+   "year": 2014,
+   "verified": true,
+   "id": 84
+  },
+  {
+   "rating": 1,
+   "title": "Requires crazy software pieces to run properly",
+   "text": "This thing heavily relies on software to do the right thing. Otherwise it goes all crazy with it's cursor acceleration. The software, however, receives... errrm... mixed reviews, specially it's supposed \"cloud features\". wat? Anyway it's not available for Linux or FreeBSD so that's another nail in the coffin, but I did have the same problem with windows 7 and I do not install random software of questionably quality on my system. So I'm returning this one. I need a mouse that I can just plug in instead of a \"normal\" mouse and this one just won't do.",
+   "year": 2013,
+   "verified": false,
+   "id": 85
+  },
+  {
+   "rating": 3,
+   "title": "Good controller for games that support Dualsense",
+   "text": "Unfortunately there aren't many that do. The regular rumble is an absolute joke compared to the deep heavy rumble that comes from Dualshock 4 and Xbox controllers. Don't get this for anything other than specific Dualsense games.",
+   "year": 2022,
+   "verified": true,
+   "id": 86
+  },
+  {
+   "rating": 4,
+   "title": "really different than most slot games, and fun",
+   "text": "I thought this game was a lot of fun. Rather than just being a basic slot game, there are quests to follow and it has more of an organised story to it. I liked the games that are included with it and found myself lost in them without even realising how long I had been playing A lot of fun for an outstanding price. Recommended to those who enjoy slot games with a bit of a twist.",
+   "year": 2018,
+   "verified": true,
+   "id": 87
+  },
+  {
+   "rating": 4,
+   "title": "Ugh",
+   "text": "This current one i bought flickers a bit and goes blank after i jump. Ill try a few more games before i give it benefit of the doubt but then again its the closet thing youll have to a real super Nintendo that actually works",
+   "year": 2019,
+   "verified": true,
+   "id": 88
+  },
+  {
+   "rating": 4,
+   "title": "great game",
+   "text": "This was a present for christmas and it has provided hours of entertainment for my daughter.She loves it and has become one of her favorites.",
+   "year": 2013,
+   "verified": true,
+   "id": 89
+  },
+  {
+   "rating": 4,
+   "title": "Nice charger",
+   "text": "This charger is great for all 4 of my PS3 remotes. I love how they line up in a single line, it takes up less room. I've had 2 different chargers that only charge 2 at a time, and they have broken within months. This 1 is holding up well so far after a few months. It lights up which I like because it works like a dim night light when I go downstairs in the middle of the night. It can sometimes give me a problem lining up the controller and the hole in the remote, but as long as you back it out and retry without forcing it in, it should last quite awhile.",
+   "year": 2019,
+   "verified": true,
+   "id": 90
+  },
+  {
+   "rating": 3,
+   "title": "Hack and slash with too much exploration required",
+   "text": "I don't regret my purchase but I'd much rather play Origins, or even Odyssey. I'd much rather play any of the original AC games. What drew me into the franchise was being stealthy, not barging across the drawbridge with a battering ram. I feel super lost with the story line, especially the alternate story in asgard. To be fair I haven't finished the game but that's the problem. I'll play through most AC games within 24 hours but I think I have maybe 40 hours on Valhalla with only 50% on the map unlocked.",
+   "year": 2021,
+   "verified": true,
+   "id": 91
+  },
+  {
+   "rating": 4,
+   "title": "Good game, wait until the price drops!",
+   "text": "Nice game, star wars end leaves many openings. Way too short, minimal replay.....star wars fan keeper game. It's fun and challenging but too short. Please make more games and make them longer and maybe more open worldish with the lore.",
+   "year": 2019,
+   "verified": true,
+   "id": 92
+  },
+  {
+   "rating": 4,
+   "title": "Ori and The Blind Forest!",
+   "text": "As a die-hard Nintendo fan, I don't think the Xbox can compete with the family-friendly games and options available. The console is nice and runs smoothly. I absolutely LOVED playing Ori and The Blind Forest- it was pretty much like playing a cinematic movie come to life. However, Nintendo still rules in our house. We have a Wii, Wii-U, Switch, and every other console ever made by them. The games for Nintendo consoles are just much less violent and cute. Xbox games are more violent and not for families.",
+   "year": 2018,
+   "verified": false,
+   "id": 93
+  },
+  {
+   "rating": 4,
+   "title": "Loved the game",
+   "text": "Loved the game. My complaint is that it's too short. Once you start playing the second game, it skips through a whole lot and you start playing as another character.",
+   "year": 2014,
+   "verified": false,
+   "id": 94
+  },
+  {
+   "rating": 3,
+   "title": "A little touchy",
+   "text": "Doesn't like to sit in charger with the wrist cord attached. But other than that it seems to work just fine.",
+   "year": 2018,
+   "verified": true,
+   "id": 95
+  },
+  {
+   "rating": 1,
+   "title": "Terrible for returning players",
+   "text": "If you're a returning player be warned. Unless you have completed all of the Main Storyline Quests when you were level 50 then you can't even start the Heavensward expansion until you've completed them. So now I'm faced with completed about 80 more quests in full raid gear before I even start the Heavensward expansion. This is a complete waste of my time and I fully regret buying this expansion and trying to re-sub, not to mention all the housing is taken and impossible to get. I'm going to buy World of Warcraft Legion and give them my money, wish I could get a refund for this.",
+   "year": 2016,
+   "verified": true,
+   "id": 96
+  },
+  {
+   "rating": 5,
+   "title": "Very Comfortable",
+   "text": "I've been using the Oculus Quest 2 original head strap but it's really uncomfortable. Now with the BOBOVR crown headset it's very comfortable and easier to put on and off. Also nice having the extra battery life for longer play.",
+   "year": 2022,
+   "verified": true,
+   "id": 97
+  },
+  {
+   "rating": 1,
+   "title": "Does not work for Windows 10",
+   "text": "I wrote to previewers about the product and was guaranteed it would work in Windows 10. It doesn't, thank goodness I purchased it through Amazon, because I was covered for a return and my money was back in my account in no time. I would not purchase without Amazon's return policy guarantee. Thanks Amazon, you are terrific!",
+   "year": 2020,
+   "verified": true,
+   "id": 98
+  },
+  {
+   "rating": 5,
+   "title": "Surprisingly good!",
+   "text": "So far this is a great controller for the money. I love how it slightly vibrates when you fire from a weapon whether it's from a shooter game or from a rpg game. My other Microsoft controllers didn't do that. If you don't mind playing fairly close to your console you should love this controller. Update: Months later and it's still going strong.",
+   "year": 2022,
+   "verified": true,
+   "id": 99
+  },
+  {
+   "rating": 3,
+   "title": "Feels good, but dead spots aplenty",
+   "text": "Not for use with racing or FPS games, should accommodate everything else alright, feels good, but anything analog in this controller has sizeable dead zones, so be careful when buying",
+   "year": 2021,
+   "verified": true,
+   "id": 100
+  },
+  {
+   "rating": 4,
+   "title": "Kids will enjoy playing this!",
+   "text": "I got this for my 11 year old daughter and she's been playing it for two days! I tried my hand at it, and my Pokemon ended up looking like a cat! lol. She is much better at it at me. I'm not sure how far the levels go, for now she is on the more basic ones I think. It makes them feel good, especially when a drawing of an artistically deficient character renders your child''s picture a masterpiece! My daughter loves that part of this game a lot.",
+   "year": 2015,
+   "verified": true,
+   "id": 101
+  },
+  {
+   "rating": 4,
+   "title": "A little awkward",
+   "text": "This controller works great and is easy to connect to different gaming systems. The light setting is a fun feature and the battery last a long time. However, the triggers are awkward to use and press.",
+   "year": 2022,
+   "verified": false,
+   "id": 102
+  },
+  {
+   "rating": 4,
+   "title": "I like it",
+   "text": "This grip is a big improvement for the Nintendo 3ds. It is kinda flimsy like some of the other reviewers have said but it is still functional. I don't have any trouble with this grip falling off. I would like it more if the handles on the bottom extended more but I use it every time I use my Nintendo 3ds. I would like something that gives a grip like an Xbox 360 controller, but until then I am happy with this product.",
+   "year": 2013,
+   "verified": true,
+   "id": 103
+  },
+  {
+   "rating": 1,
+   "title": "Stopped working after 3 weeks",
+   "text": "This review is for the Basilisk hyperspeed wireless mouse. It was an excellent gaming mouse for the 3 weeks it lasted. It started to lag and pause mid game. No matter what I did, including changing the battery, taking it out for 5 min, adjusting settings, nothing helped. I am doing an exchange so we will see if it was just a faulty mouse, but I've noticed that MANY others are having this same issue. I will update if the new one works.",
+   "year": 2021,
+   "verified": true,
+   "id": 104
+  },
+  {
+   "rating": 5,
+   "title": "Decided to buy this for my new computer and the game is great. Just like the first one only better",
+   "text": "I played Luxor for many years on my old computer. Decided to buy this for my new computer and the game is great. Just like the first one only better.",
+   "year": 2015,
+   "verified": true,
+   "id": 105
+  },
+  {
+   "rating": 2,
+   "title": "No go for me, bad shape.",
+   "text": "I can't pick this mouse up. When you're using it for gaming it slips about your hand and you can reposition your hand.",
+   "year": 2016,
+   "verified": true,
+   "id": 106
+  },
+  {
+   "rating": 5,
+   "title": "Heaven for Large Hands",
+   "text": "Still going after about a year of daily usage (8 hrs+ per day ). As someone with fairly large hands this is the only mouse that feels natural at rest.Had to change the batteries once in this period and never turn it off btw.",
+   "year": 2018,
+   "verified": true,
+   "id": 107
+  },
+  {
+   "rating": 2,
+   "title": "Nice features, but switches degrade in well under a year.",
+   "text": "I was initially a little worried about ordering a new mouse from a Chinese brand I've never heard of, but the reviews won me over. I actually really enjoyed this mouse until it started registering single clicks as double clicks less than 9 months later. Now I'm in the market for a new mouse again, and I'll be looking elsewhere.",
+   "year": 2017,
+   "verified": true,
+   "id": 108
+  },
+  {
+   "rating": 5,
+   "title": "Its good",
+   "text": "Sounds like what you would expect from a 70-100 dollar headset. The mic is a tad bit on the quiet side, but audio is good. I didn't really like the stock earcups so I bought BRAINWAVEZ earcups which feel really good. Overall it sound really good.",
+   "year": 2020,
+   "verified": true,
+   "id": 109
+  },
+  {
+   "rating": 3,
+   "title": "So disappointed...",
+   "text": "Do you like a game that 85% cut scenes and only 15% free game exploration? Then boy, is this the game for you! Some of the cut scenes are back to back (4-6 at a time) and can last over 20 minutes! It gets a little better the deeper you go into the game, but not much. They tried to add too much into one game instead of focusing on quality.",
+   "year": 2019,
+   "verified": true,
+   "id": 110
+  },
+  {
+   "rating": 1,
+   "title": "Loved it at first....",
+   "text": "Was a great controller at first and loved the Mario silhouette, but 6 months after buying it, the controller is now ghosting. Extremely frustrating when playing Zelda and he turns and walks off cliffs grrrrr thats an awful expensive price for something that didn't last but 6 months.",
+   "year": 2020,
+   "verified": true,
+   "id": 111
+  },
+  {
+   "rating": 3,
+   "title": "Am I getting old?",
+   "text": "I must be getting older. When street fighter 2 came out on SNES, I was the champ. Now I am a chump. This game is hard to master but the graphics are phenomenal as one would expect.",
+   "year": 2014,
+   "verified": true,
+   "id": 112
+  },
+  {
+   "rating": 5,
+   "title": "These are AWESOME!!",
+   "text": "I own all three of these and saw they are now selling as a bundle. What a great idea. I love all of DoubleFine's games and these I consider some of their best ever. Tim Schaffer has the most imaginative writing, super cool artists and wacky characters living in quirky worlds. My kids love anything that Tim Shafer the game-god has touched. I am going to give this bundle as gifts for birthday parties this year. Its perfect. And the perfect price.",
+   "year": 2012,
+   "verified": false,
+   "id": 113
+  },
+  {
+   "rating": 5,
+   "title": "Fun games, recommended for all ages!",
+   "text": "These games are a lot of fun. I was really surprised at the options available. You can play the games following the classic rules, or you can tweak them to make them more interesting. Definitely recommended. It has good graphics and animations to keep the games fun.",
+   "year": 2016,
+   "verified": true,
+   "id": 114
+  },
+  {
+   "rating": 1,
+   "title": "Broken From the Start",
+   "text": "The controller would turn on for a few minutes then disconnect. My husband messed with it and got it to work properly for a few weeks then the problem started again. From now on I'll just buy controllers from GameStop.",
+   "year": 2019,
+   "verified": true,
+   "id": 115
+  },
+  {
+   "rating": 1,
+   "title": "Trash!!",
+   "text": "The USB ports don't work. It's flimsy. The side to hold games don't work. They're too small to hold the games. If I blew on my PS4 it'd give more air than this trash. It doesn't even charge controllers. What a waste of 20 dollars. I wish I wasn't so busy when I first bought this. I would've returned it in an instant.",
+   "year": 2019,
+   "verified": true,
+   "id": 116
+  },
+  {
+   "rating": 4,
+   "title": "Great combat, ruff art style",
+   "text": "Animations are a bit stiff but the gameplay is spot on and reminds me of ps1 fighting games. Plenty to to off or online.",
+   "year": 2018,
+   "verified": true,
+   "id": 117
+  },
+  {
+   "rating": 4,
+   "title": "my own fish farm",
+   "text": "i have fun it was easy to start and free my kind of game it becomes more challenging as i go the only thing i dont like is not being able to erase the high scores there might be a way but i havent fiqured it out yet i love the earning and learning of the fish of the sea i think it would be fun for all ages family friendly",
+   "year": 2011,
+   "verified": true,
+   "id": 118
+  },
+  {
+   "rating": 1,
+   "title": "cheap quality",
+   "text": "cases looked the same in pictures but they are actually made out of cheaper quality and you can tell it in your hands",
+   "year": 2018,
+   "verified": true,
+   "id": 119
+  },
+  {
+   "rating": 5,
+   "title": "Can't go wrong with FFX",
+   "text": "Game play graphics don't seem to be much better than when we originally played FFX, but the cutscenes are definitely more beautiful in HD. Just getting started playing and noticed the option for standard glyph map or expert. Evidently the expert was available in international versions and just included in US remastered version. Storyline holds up after many years and the gameplay is great for older gamers whose eyes can't handle fast paced FPS's like we used to be able to.",
+   "year": 2015,
+   "verified": true,
+   "id": 120
+  },
+  {
+   "rating": 5,
+   "title": "works great!",
+   "text": "I love the way these feel. They sound nice and are comfortable for long use. The mic sounds great and all the buttons work as expected.",
+   "year": 2019,
+   "verified": false,
+   "id": 121
+  },
+  {
+   "rating": 3,
+   "title": "It's ok",
+   "text": "But if a pain to install even following the directions. Adds protection but it does ruin the look of the screen and makes touch a bit harder to do. I'll leave it on for the protection aspect but will replace it with another brand later",
+   "year": 2022,
+   "verified": true,
+   "id": 122
+  },
+  {
+   "rating": 3,
+   "title": "Not my son's favorite",
+   "text": "I bought this for my son and he likes it but it is not one of his favorites. There not that many game modes and it gets repetitive after a while. Sometimes when my son gets into a game he said it will go to a black screen and he has to restart the game.",
+   "year": 2015,
+   "verified": true,
+   "id": 123
+  },
+  {
+   "rating": 5,
+   "title": "Great KB",
+   "text": "Great overall keyboard, fantastic for the price. Love the tactile feel & customizable color zones. Feels very high quality. Volume roller is cool. Magnetic wrist rest is a life saver. If I had one gripe it would be the Cap lock / Num lock / Scroll lock indicators...they are tiny pin-hole sized LEDs that are right behind a row of 1in tall keys, they're not visible from a normal typing position.",
+   "year": 2021,
+   "verified": true,
+   "id": 124
+  },
+  {
+   "rating": 1,
+   "title": "Microphone Barely Works",
+   "text": "I'm supposed to cancel noise? Didn't do that. 2 star for sound quality because although you can hear well, the microphone is TERRIBLE at picking up sound. This is also why I gave 1 for gaming because you have to literally shout every time in order for people to hear you. Disappointed.",
+   "year": 2021,
+   "verified": true,
+   "id": 125
+  },
+  {
+   "rating": 3,
+   "title": "Light Weight",
+   "text": "Wasn't really thrilled -- the mouse is so light. Actually ordered another and stored this as a replacement.",
+   "year": 2019,
+   "verified": true,
+   "id": 126
+  },
+  {
+   "rating": 3,
+   "title": "It's ok...needs more games",
+   "text": "So I bought the Playstation Move assuming Sony was planning on releasing some games for it. It's been quite awhile since any games have come out. Seeing that the prices have dropped quite a bit over the past few months, maybe Sony is planning on getting the Move in more people's homes so that game maker's will actually want to make games for it. As it is now, I wouldn't but it but if you do, there are two or three games that I'd highly recommend. The Sports game that comes with the bundle, The Fight: Lights Out, and Resident Evil 5: Gold Edition",
+   "year": 2011,
+   "verified": true,
+   "id": 127
+  },
+  {
+   "rating": 2,
+   "title": "Does.Not.Last.",
+   "text": "Awesome present from my boyfriend, worked great for a few months and now the light is faint and the mouse is unresponsive.",
+   "year": 2015,
+   "verified": false,
+   "id": 128
+  },
+  {
+   "rating": 5,
+   "title": "Good replacement",
+   "text": "Got this as a replacement for my old wireless bar and it's easy to install and use. Just not a fan of the wires but I needed something quick to arrive and wouldn't break the bank",
+   "year": 2022,
+   "verified": true,
+   "id": 129
+  },
+  {
+   "rating": 3,
+   "title": "Works but it's too small and tight",
+   "text": "The card slots are almost the size of a card, which makes everything fit TOO tight and makes no room for anything else. Putting bills in this thing is also difficult as it makes it even tighter. The pocket inside is also a pain because the snaps go through the pocket and you can only fit half a card inside it. I do love the theme though. If you don't plan on having a lot of stuff crammed into this it's a good buy, but again it's really too tight for just about everything. Make it bigger guys! Come on I know you can do it! Would make it much more convenient.",
+   "year": 2013,
+   "verified": true,
+   "id": 130
+  },
+  {
+   "rating": 3,
+   "title": "Does not work on Mac OS X",
+   "text": "I love Razer products and my gaming rig is whole Razer setup, bought this one for my Mac workstation, and guess what Razer Synapse does not recognize the mouse",
+   "year": 2021,
+   "verified": true,
+   "id": 131
+  },
+  {
+   "rating": 1,
+   "title": "BELT NOT INCLUDED",
+   "text": "BELT NOT INCLUDED. Before purchasing, I read the reviews. I read the questions asked and answered. Everything indicated there was a belt included. I get the Zumba, I open the package and there is no belt. I read the instructions and it says on page 2 \"this game is designed to be played with the included Zumba Fitness Belt\". Majesco Sales Inc, I would like a refund or a Zumba Fitness Belt mailed to me.",
+   "year": 2015,
+   "verified": true,
+   "id": 132
+  },
+  {
+   "rating": 4,
+   "title": "Good enough",
+   "text": "hands are no longer cramped, I can play for more than 10 minutes. As other reviewers stated you can't swap cartridges with the grip installed. On mine, the top cover didn't fit quite right and the Z/back buttons weren't working right. Removing the top cover fixed the problem, but left me without protection. I could probably trim the cover to get some back; mostly i wanted it for the comfort grip.",
+   "year": 2017,
+   "verified": true,
+   "id": 133
+  },
+  {
+   "rating": 3,
+   "title": "MEH",
+   "text": "Can be a bit of a challenge to connect and remove the controllers from this dock- leaves me questioning if this is any better than just using the USB cable to charge the controllers. LED lights are BRIGHT! Will disturb night time TV/gaming",
+   "year": 2016,
+   "verified": true,
+   "id": 134
+  },
+  {
+   "rating": 4,
+   "title": "Pretty Good So Far",
+   "text": "Using on a power hungry Elite Controller - I plug it in @ night for the juice time. Have only run out of Fiz once - but that's on me - forgot to charge after a few days constant use. Was unhealthily Playing the Fallot Quatro about 9-10 daily hours - on average - and the battery was still around half or more when done. The Charging Indicator on the Charge and Play Cable is cool - Elite Controller Braided Cable doesn't even have that feature :(",
+   "year": 2016,
+   "verified": true,
+   "id": 135
+  },
+  {
+   "rating": 4,
+   "title": "great budget mouse",
+   "text": "The mouse is great for the price. Ease to use, low latency. Only negative I have is that sometimes you have to click hard for it to register.",
+   "year": 2021,
+   "verified": true,
+   "id": 136
+  },
+  {
+   "rating": 1,
+   "title": "Don't buy it!",
+   "text": "I purchased this case because it appeared to be a hard case, but it's hardly that. This case won't protect anything if you drop it. Also, the way the cartridge storage is setup inside is horrible. There was apparently very little thought put into this case. I'm returning it and getting a real protective case.",
+   "year": 2017,
+   "verified": true,
+   "id": 137
+  },
+  {
+   "rating": 5,
+   "title": "One of the BEST Zombie killing games EVER!!!",
+   "text": "I ordered this game for my nephew because he was giving me a hard time for a game like this so I ordered one here in Amazon and we got it the next day. This is a great game specially if you're one of those \"The Walking Dead\" series fanatics and cannot wait to basg your way through them. My nephew was happy and so am I. The game is rated NC-17 and not recommended for kids",
+   "year": 2014,
+   "verified": true,
+   "id": 138
+  },
+  {
+   "rating": 2,
+   "title": "Good movie but not good game",
+   "text": "Good movie if your into watching movies instead of playing video games. To me it was like watch movie pick choice watch movie pick another choice. There wasn't much time spent playing a game. I don't like watching movies when I am supposed to be playing a game. I was bored and aggravated the majority of this game.",
+   "year": 2013,
+   "verified": false,
+   "id": 139
+  },
+  {
+   "rating": 4,
+   "title": "Don't overpay, but a good controller.",
+   "text": "Bought this at a brick and mortar store for $24.99 and for that price it's fine. Came with a free downloadable Prima e-guide for Luigi, so you may just want to Stop at local Game store, for that bonus. Close enough to an XBox controller which is what I personally wanted, plugs into a Wiimote.",
+   "year": 2014,
+   "verified": false,
+   "id": 140
+  },
+  {
+   "rating": 3,
+   "title": "More or less",
+   "text": "I didn't like this too much. It's uncomfortable to mount and it leaves bubbles. I'm am I.T. guy and I followed all the instructions and everything and still was bad.",
+   "year": 2018,
+   "verified": true,
+   "id": 141
+  },
+  {
+   "rating": 3,
+   "title": "good case but",
+   "text": "the zipper scratched my joy control..........now i have to half open the zipper so it wont scratch my control again......but this looks like a great case",
+   "year": 2017,
+   "verified": true,
+   "id": 142
+  },
+  {
+   "rating": 5,
+   "title": "Absolutely Perfect!!",
+   "text": "I got this as a Christmas present for my daughter who absolutely loves Rapunzel! I love that it's a 2 player game and is also perfect for a boy to play along as well. She (we) have played the game all the way through about three times now.",
+   "year": 2013,
+   "verified": true,
+   "id": 143
+  },
+  {
+   "rating": 4,
+   "title": "Great game for the price",
+   "text": "I bought this game for my husband for our anniversary and he has really enjoyed it. He beat the game pretty quickly and that's the only reason that it lost a star.",
+   "year": 2012,
+   "verified": true,
+   "id": 144
+  },
+  {
+   "rating": 3,
+   "title": "It is pretty great so long as you bear in mind in mind what it is",
+   "text": "I have big hands. One of my concerns with getting a Switch was whether or not the default Jpycons would be too small. Something this beefy alleviates that issue. They're mighty and look quite pretty. I'm not sure about the programmable buttons though. I kept hitting them by accident.",
+   "year": 2021,
+   "verified": true,
+   "id": 145
+  },
+  {
+   "rating": 4,
+   "title": "Hidden objects",
+   "text": "I do like these games, however, if you're a true hidden object player, you'll find this easy. For me, I just play them for enjoyment while I'm watching t.v. This suits me fine. I like that I get to earn items and build a scene.",
+   "year": 2012,
+   "verified": true,
+   "id": 146
+  },
+  {
+   "rating": 2,
+   "title": "It worked, but...",
+   "text": "Well, you get what you pay for, but when a power box starts sounding like a jetliner having a heart attack at the exact date the return window closes, it's really aggravating. It still works, but at startup it absolutely roars for a good ten minutes before calming down. Might be a loose fan but I don't know. Can't open it without destroying the dumb thing. Doesn't happen consistently so at least it's not a constant pest. If you can't handle something like this, get a brand product with better quality.",
+   "year": 2020,
+   "verified": true,
+   "id": 147
+  },
+  {
+   "rating": 4,
+   "title": "Decent...but...",
+   "text": "As other reviewers have mentioned this headset is amazing. The sound is great for an old rock n roller such as myself. My only gripe is the size. These will not properly fit old men with big head syndrome. I gave them my grandson and he thinks his grandpa is 'the coolest dude' in the world.",
+   "year": 2014,
+   "verified": false,
+   "id": 148
+  },
+  {
+   "rating": 3,
+   "title": "\"Eh\" game.",
+   "text": "At the beginning I thought this game would be good, but didn't take long to became boring. There were a LOT of hidden object games...maybe too many, and I found myself clicking on anything and everything just to get through them (thankfully no penalties are given). The mini games were so-so and a few could have use more instruction but you can skip over them as soon as the timer fills up. The hint button recharges fairly quickly and I found myself using it just to find out where I needed to go. Finished the game, but am very glad I only paid $2.99 for it and already deleted it from my system.",
+   "year": 2013,
+   "verified": true,
+   "id": 149
+  },
+  {
+   "rating": 5,
+   "title": "Works perfectly for the Nintendo 3DS",
+   "text": "My daughter lost her stylus for her Nintendo 3DS. I bought this 3-pack and they seem to be identical to the one she lost. Fits well in its little designated compartment in the back of the Nintendo. Recommended product if you need a replacement for your Nintendo 3DS. When you have little ones, they tend to disappear rapidly. It's best to have a 3-pack on hand anyway, even if your original stylus is still in place right now.",
+   "year": 2012,
+   "verified": true,
+   "id": 150
+  },
+  {
+   "rating": 5,
+   "title": "A little uncomfortable for long periods of time",
+   "text": "Well made, seem durable, but I find them a little uncomfortable to wear for long gaming sessions. The mic is awesome though, and so is the sound. I see little use for the light, but maybe some people like this feature. I found it unnecessary.",
+   "year": 2018,
+   "verified": true,
+   "id": 151
+  },
+  {
+   "rating": 3,
+   "title": "fun game but did not get my pre order soundtracks as advertised.",
+   "text": "game is fine but did not come with the soundtrack as advertised. would be 1 star but I love digimon.",
+   "year": 2017,
+   "verified": true,
+   "id": 152
+  },
+  {
+   "rating": 1,
+   "title": "Received damaged in mail. Had to replace the internal cardboards myself.",
+   "text": "Received damaged in mail. Had to replace the internal cardboards myself. Not sure how it was damaged as it arrived flattened like it was crushed under something heavy that bent the internal cardboards holding the case walls up. But yet the box it was shipped in was not damaged at all. Not sure how that happened as it doesn't make sense to me. Other than that, I can only imagine that this travel bag could have been nice. I can say the top case is a great fit for the Nintendo Switch. My brother in law has this exact case/bag and it's just perfect. I only wished mine arrived undamaged.",
+   "year": 2020,
+   "verified": true,
+   "id": 153
+  },
+  {
+   "rating": 1,
+   "title": "Software is too old to be installed on 64 bits",
+   "text": "Will not install on Window 7. Contacted Cosmi and was told that this software is really old and is not compatible to 64 bits. They have stopped producing this software years ago. The bottom line, Amazon should not be selling this w/o any warning on the web.",
+   "year": 2014,
+   "verified": true,
+   "id": 154
+  },
+  {
+   "rating": 5,
+   "title": "Simple, Entertaining, Effective",
+   "text": "Nintendo does it again. They created an amazing product. It's intuitive, easy to learn, and interactive. The music and game modes are great. It's a lot more fun playing with other people. If you have a treadmill, it makes the game even more amazing. 100/10 would recommend",
+   "year": 2021,
+   "verified": true,
+   "id": 155
+  },
+  {
+   "rating": 1,
+   "title": "Invalid Redeem Code for US!",
+   "text": "Code does NOT work! I'm in the USA - error code not available in my region!? Error Code: WC-40376-0 Description: Product voucher does not match the account's region. Recommend Action: This product or content is not available in your account's country/region. Please confirm terms of use for the product or content. Terms are already accepted in PS4. No terms to accept with product. Now I have the hassle of return...and my son is very disappointed he does not have the game he wanted.",
+   "year": 2017,
+   "verified": true,
+   "id": 156
+  },
+  {
+   "rating": 4,
+   "title": "Good product",
+   "text": "Not quite as eel slick as i hoped for but a nice skin. I like it better than the stickers we had to use on ps3.",
+   "year": 2014,
+   "verified": true,
+   "id": 157
+  },
+  {
+   "rating": 2,
+   "title": "They work",
+   "text": "They were working great but all of a sudden stopped. They headphones will not take a charge anymore and I couldn't find anyone to fix them.",
+   "year": 2021,
+   "verified": true,
+   "id": 158
+  },
+  {
+   "rating": 4,
+   "title": "Not bad!",
+   "text": "This feels comfortable to the touch and the hand. The attachmenta for the joysticks are not that high quality.",
+   "year": 2019,
+   "verified": true,
+   "id": 159
+  },
+  {
+   "rating": 2,
+   "title": "Games for Windows Live...",
+   "text": "The game itself is great, but Games for Windows Live is such a frustrating piece of garbage. I wish it would just die and stop bringing down my PC gaming experience.",
+   "year": 2013,
+   "verified": true,
+   "id": 160
+  },
+  {
+   "rating": 5,
+   "title": "Game freezes occasionally, but loved it!!",
+   "text": "I purchased multiple copies of this game years ago when they were around $20 each for myself and the kids. We enjoyed it, especially the fishing aspect….and the shops where you could buy clothes and furniture. It is similar to Animal Crossing in that respect. We quickly discovered the need to save often. If we played for hours at a time, the game would sometimes freeze, and hours worth of gameplay and collecting things was lost. The magic school was fun…as there were different professors and lessons offered in the daytime, and nighttime. It's definitely a fun game to play.",
+   "year": 2021,
+   "verified": false,
+   "id": 161
+  },
+  {
+   "rating": 3,
+   "title": "Not that great",
+   "text": "They fit but they just are way to bulky and thick very uncomfortable to use especially for long extended use.",
+   "year": 2022,
+   "verified": true,
+   "id": 162
+  },
+  {
+   "rating": 5,
+   "title": "Great game if you like story, interesting characters and over all fun.",
+   "text": "I'll be playing this for years to come. Sure there will always be a few problems, but the story is good, the NPC's are very interesting and the fun is outstanding.",
+   "year": 2015,
+   "verified": true,
+   "id": 163
+  },
+  {
+   "rating": 4,
+   "title": "Good game!",
+   "text": "If you like shooter games, this game is for you. I purchased this game when it was on sale and had fun playing it.",
+   "year": 2013,
+   "verified": true,
+   "id": 164
+  },
+  {
+   "rating": 2,
+   "title": "To many crashes & not enough patches",
+   "text": "I have played this game long ago and loved it. Bought this one and it needed so many patches that i just could not find online. Could not play the game and was very disapointed!",
+   "year": 2012,
+   "verified": true,
+   "id": 165
+  },
+  {
+   "rating": 2,
+   "title": "Echoes for other players in chat with me",
+   "text": "It cancels sounds around me and sounds alright, but everyone who's in a chat with me hears their own voices repeated back to them. It's really annoying for them.",
+   "year": 2022,
+   "verified": true,
+   "id": 166
+  },
+  {
+   "rating": 4,
+   "title": "best present",
+   "text": "bought this last year for my nephews. once we figured out how to play, the boys love it. they have mastered all levels and still like playing. if you are a fan of P & F, this is a fun game.",
+   "year": 2012,
+   "verified": true,
+   "id": 167
+  },
+  {
+   "rating": 5,
+   "title": "Fun for those who aren't serious gamers",
+   "text": "Update: they sent me a replacement game controller and it seems to be working better. I like the feel and build. Even the buttons are good. The connectivity well that is kinda of an issue. Seems to time out or just stop working every 15-30 min. Really bad if your in the middle of an online game and your controller has to be rebooted. Plus the battery compartment is supper small and hard to get batteries in.",
+   "year": 2018,
+   "verified": true,
+   "id": 168
+  },
+  {
+   "rating": 1,
+   "title": "Don't even bother with this very cheap controller.",
+   "text": "It came with the left button on the bottom broken. It is a very cheaply made controller. Stay far away from this product.",
+   "year": 2021,
+   "verified": true,
+   "id": 169
+  },
+  {
+   "rating": 3,
+   "title": "The \"bonuses\" included with this item are expired as it ...",
+   "text": "The \"bonuses\" included with this item are expired as it says on the back cover, March of 2014. Keep this in mind when purchasing.",
+   "year": 2015,
+   "verified": false,
+   "id": 170
+  },
+  {
+   "rating": 4,
+   "title": "Good quality chocolates",
+   "text": "I have favored this brand for years, a very good combination of chocolatey nuttiness. They didn't seem to be super fresh but I didn't have a problem with them. I would buy again",
+   "year": 2022,
+   "verified": true,
+   "id": 171
+  },
+  {
+   "rating": 4,
+   "title": "Nice grip",
+   "text": "The value is good but they tend to slide off from time to time far as the sleeve grip is clutch great if you sweat like me on shooting games",
+   "year": 2021,
+   "verified": true,
+   "id": 172
+  },
+  {
+   "rating": 2,
+   "title": "Not as good as Sonic or Mario!",
+   "text": "I bought this for my younger brother to give him a few more games to play on the Wii, therefore I can't really comment on all the individual games that makeup this title, but I would say is that my brother never really took to this and it has pretty much sat on the shelf unused. It is quite basic in terms of its game play so not on the same level as a Mario Kart, or Sonic & Mario at the Olympic Games. Therefore, kids are likely to find this less enjoyable and get bored of it pretty quickly. I would suggest paying a little more and investing in one of the more popular titles.",
+   "year": 2014,
+   "verified": false,
+   "id": 173
+  },
+  {
+   "rating": 1,
+   "title": "Buyer beware",
+   "text": "Can't return and my XBOX doesn't work with this plug. It is for a dated XBOX, not new ones. New one connect to your phone instead with an app. Buyer beware!",
+   "year": 2017,
+   "verified": true,
+   "id": 174
+  },
+  {
+   "rating": 2,
+   "title": "Cute but didn't work and was clearly a used item which wasn't stated in description",
+   "text": "I needed to replace co troller which was drifting when I used it (ended up keeping it). This is so cute I really was excited about it. BUT it came clearly as a USED item, handles were dirty as was back of controller. I'm tried it anyway because I got a discount on the price. Charged it over night, could NOT get it to connect to my switch. Sent it back. Disappointed.",
+   "year": 2022,
+   "verified": false,
+   "id": 175
+  },
+  {
+   "rating": 5,
+   "title": "Fits well, makes the device nicer to hold for sure",
+   "text": "Fits perfect I Had to return to buy another one for my middle child once she saw this on my youngest device lol If you bought a Nintendo brand case it is a VERY tight squeeze to get it back into the case with this on I bought a different case from amazon to hold it AND it's cord so it was no problem for me",
+   "year": 2020,
+   "verified": true,
+   "id": 176
+  },
+  {
+   "rating": 3,
+   "title": "Console strategy games are just hard to make",
+   "text": "I expected this to be better. I made one review before release and was very excited. I played for a few days and got bored. I was very saddened because I was looking forward to playing this as much as my computer MOBAs.",
+   "year": 2017,
+   "verified": true,
+   "id": 177
+  },
+  {
+   "rating": 4,
+   "title": "I wanted to like this, and in some ways I do",
+   "text": "I wanted to like this, and in some ways I do, but I have to confess that I have a hard time keeping these headphones on my head. Usually I have a problem with fitting headsets over my head comfortably. This case is the opposite - I can get it on but it keeps sliding off, no matter what position the sizing mechanism is. The sound for the microphone and the earpieces are really good, and I like Logitech's software used with it, but as it keeps sliding off my head, I've had to put this to a backup set.",
+   "year": 2017,
+   "verified": true,
+   "id": 178
+  },
+  {
+   "rating": 5,
+   "title": "On the Go Gaming",
+   "text": "My teenage son loves his Switch. It has replaced his DS's. He can dock the hand held unit to play on the tv and then remove to play in the car.",
+   "year": 2020,
+   "verified": true,
+   "id": 179
+  },
+  {
+   "rating": 5,
+   "title": "GTA",
+   "text": "Awesome game. Excellent game play, everything I was expecting and more. I can play online with friends and good to waste a couple hours.",
+   "year": 2012,
+   "verified": true,
+   "id": 180
+  },
+  {
+   "rating": 2,
+   "title": "Bought it in 3/2018 and the microphone died 10/2018",
+   "text": "I had been buying Turtle Beach headsets and having them break on the frame that held the ear piece in place. I had always had good luck with Logitech products so I bought the G633 headset. I am happy to say the frame held up but the microphone didn't. it started sounding like was crackly and staticy and after trying another headphone I determined that the G633 had gone bad. The warranty was up and Amazon wouldn't do anything about it so I guess the moral to this story is buy Logitech keyboards (I have the G910), mice (I have the G502) and G13 gamepads but you might consider passing on the headphones and take a look at Steel Series head sets.",
+   "year": 2018,
+   "verified": true,
+   "id": 181
+  },
+  {
+   "rating": 1,
+   "title": "CODE WON'T WORK AND NO SUPPORT OPTION FROM AMAZON!",
+   "text": "Just downloaded our code and it gives me an error message that my code is not valid. There is zero option for support in the order details either... not impressed AMAZON.",
+   "year": 2019,
+   "verified": true,
+   "id": 182
+  },
+  {
+   "rating": 3,
+   "title": "Wii",
+   "text": "I don't like this game. Too boring. My wife likes it, but I don't see her playing it. The instructions are not very clear on what you are suppose to do. I guess the kids will have to show us how to play the game.",
+   "year": 2010,
+   "verified": true,
+   "id": 183
+  },
+  {
+   "rating": 3,
+   "title": "Great value",
+   "text": "Haven't use the charging feature yet. But regardless. Is a great value to the alternatives.",
+   "year": 2021,
+   "verified": true,
+   "id": 184
+  },
+  {
+   "rating": 1,
+   "title": "Doesn't work",
+   "text": "Doesn't turn on. Plugged it in and the light didn't come on and I can't see if it's just not getting a good connection cause of the design. Sad days",
+   "year": 2023,
+   "verified": true,
+   "id": 185
+  },
+  {
+   "rating": 4,
+   "title": "Great quality, but not exactly the same",
+   "text": "I do indeed like this product, but I admit that when I ordered it, I was expecting the same exact feel of a real SNES controller. Either that's something that's difficult to replicate, or they designed this product for longer life, but it feels a little tougher and slightly less responsive than a real one. The buttons are a little harder to press and the whole thing looks a little more sturdy, but again I would much prefer one built like the original. It gets the job done though.",
+   "year": 2011,
+   "verified": true,
+   "id": 186
+  },
+  {
+   "rating": 2,
+   "title": "Almost pointless single player.",
+   "text": "Single player has no progression. Many cars are DLC only. Multiplayer for this 2012 game is dead. I thought it would be fun as single player but this is really just burnout paradise with less everything. On PC is runs surprisingly sluggish on a modern high end 2017 PC that can run anything. I can get 60 frames but the steering feels sluggish anyway. you have been warned.....",
+   "year": 2017,
+   "verified": true,
+   "id": 187
+  },
+  {
+   "rating": 2,
+   "title": "Doesn't last.",
+   "text": "I bought it twice because the first broke quickly, and then the other one broke quickly. It became close in the switch and would not charge it anymore.",
+   "year": 2019,
+   "verified": true,
+   "id": 188
+  },
+  {
+   "rating": 3,
+   "title": "Good, but..",
+   "text": "I rly like this keyboard. The only downside is the D key stopped working properly after a month. Not that it doesn't work at ALL, but I noticed it when I was playing games and I died to things I was clearly (trying lol) to move out of.",
+   "year": 2021,
+   "verified": true,
+   "id": 189
+  },
+  {
+   "rating": 2,
+   "title": "Buttons not manageable....",
+   "text": "Okay, as a big fan of the old arcade games, especially Galaga and Galaxian, and I'm very good at both, it is very hard to play them as we do (did) in the arcade on this game system. The buttons are too small to use with adult fingers in playing these games. The shooting for Galaxian and Galaga is very subpar, not much shooting power so to speak. I was very much looking forward to this game of the lot I bought for my DS but this one bites the dust, sadly. My young son plays them better (smaller fingers).",
+   "year": 2008,
+   "verified": false,
+   "id": 190
+  },
+  {
+   "rating": 5,
+   "title": "Super fun and great on a large flatscreen hdtv.",
+   "text": "A much better game than the one on your phone. Several levels and planets with characters from Star Wars. It's a great game but you have to have patience because all planets have some easy levels for getting three stars and a few are hard to solve. It will keep you busy for months.",
+   "year": 2016,
+   "verified": true,
+   "id": 191
+  },
+  {
+   "rating": 2,
+   "title": "not for everyday use, doesnt hold up.",
+   "text": "controller isnt that old, but it is having serious issues. the right joystick is \"off\" center, and constantly allows your point of view to drop to your feet or the sky. really screws up your gameplay. expected it to last longer for no more use than its gotten.",
+   "year": 2016,
+   "verified": false,
+   "id": 192
+  },
+  {
+   "rating": 2,
+   "title": "Just not for me.",
+   "text": "So I thought this thing would have to be cool and for the price, why not. Uhm... it's from 2004. It works but who cares. You have to manually assign the buttons. So over it.",
+   "year": 2013,
+   "verified": true,
+   "id": 193
+  },
+  {
+   "rating": 2,
+   "title": "Bad Capacity",
+   "text": "These packs have 10x less capacity than the standard AAs. They have to be sat just right on the stand to get them to charge, a few times I have gone to play and they did not charge at all.",
+   "year": 2020,
+   "verified": true,
+   "id": 194
+  },
+  {
+   "rating": 4,
+   "title": "nice console overall",
+   "text": "It is awesome already that you can finally play your old favorites again, so huge plus for that. It is easy to set up and use for everyone in the familiy. The only problem we have sometimes, it doesn't read the game even though we know it is working since we played it the day before. There is nothing you can do, just play something else and it mostly works again another day? I remember having similar issues with the original NES, so they even copied the problems :-).",
+   "year": 2013,
+   "verified": true,
+   "id": 195
+  },
+  {
+   "rating": 3,
+   "title": "hard to get the remote in just the right spot",
+   "text": "thats the biggest problem I have with this product. Other than that my son plays for hours without an issue but has a heck of a time getting it to fit snug in the spot for charging.",
+   "year": 2014,
+   "verified": true,
+   "id": 196
+  },
+  {
+   "rating": 3,
+   "title": "Get the XBOX version",
+   "text": "If you have an XBOX console, do NOT buy the PC version. It's amazing how much more extensive, detailed and rich the world is on the XBOX. Harry actually starts out on the Weasley's farm and then gets to explore Diagon Alley. The PC version uses cut scenes to take you right to the womping willow. Also the XBOX Hogwarts is much larger and richer looking than the PC version. The characters look the same but that's where the similarities end. It's clear there were two very different design efforts. Yes, you'll have a lot of fun with the PC version but if you have a gaming console, consider buying that version instead.",
+   "year": 2002,
+   "verified": false,
+   "id": 197
+  },
+  {
+   "rating": 3,
+   "title": "Okay but flat sounding",
+   "text": "I've used these in a variety of situations now - gaming, music, zoom/skype - and I'm not blown away. They're super comfy which I enjoy; no ear ache! But the noise cancellation doesn't cancel sounds, it mostly just makes them muffled and wide. The sound quality is low. There's some bass, but it doesn't really add depth because the sound is so flat to begin with. I have some mid-range headphones that blow these out of the water. Overall I can't really think of a situation where I benefit from using these over my other headphones.",
+   "year": 2021,
+   "verified": false,
+   "id": 198
+  },
+  {
+   "rating": 2,
+   "title": "Lacks fine control",
+   "text": "The ergonomics of the mouse are decent and Bluetooth connects flawlessly, but there is a lack of fine control for any kind of professional work or gaming. I've tried to use it with Adobe Creative Cloud apps, such as Photoshop and InDesign, and was so frustrated I gave up after trying it on several surfaces. I will probably give it to a relative for basic e-mail and web-browsing use.",
+   "year": 2022,
+   "verified": true,
+   "id": 199
+  },
+  {
+   "rating": 4,
+   "title": "a bit of a challenge,but a fun game for the sherlock holmes fans",
+   "text": "I'm still figuring this game out as I go,seems it's got both the feel of sherlock holmes and agatha christie at same tme",
+   "year": 2018,
+   "verified": true,
+   "id": 200
+  },
+  {
+   "rating": 1,
+   "title": "c it is a very difficult game that is not as fun as Tiger Woods PGA Tour 10",
+   "text": "Trying to return it b.c it is a very difficult game that is not as fun as Tiger Woods PGA Tour 10.",
+   "year": 2015,
+   "verified": true,
+   "id": 201
+  },
+  {
+   "rating": 5,
+   "title": "I love this game",
+   "text": "Talk about throwback! I love this game, and my 3 year old loves watching me play it! So glad to find a $15 retro Nintendo console to play all my old games and to add this one to the stack!",
+   "year": 2015,
+   "verified": true,
+   "id": 202
+  },
+  {
+   "rating": 4,
+   "title": "Nice latches. The install is not the easiest, but worth it.",
+   "text": "These metal latches are very nice, good quality, and much better than the plastic ones. Installing these Joycon latches is not a quick and easy procedure. You are dealing with tiny screws and springs. This is not the fault of this item, just the nature of a Joycon. The provided tools work fine, but if your going to do more than 1 or 2 replacements, I suggest investing in better tools.",
+   "year": 2019,
+   "verified": true,
+   "id": 203
+  },
+  {
+   "rating": 2,
+   "title": "I don't know why but this download did not work ...",
+   "text": "I don't know why but this download did not work . It keeps flickering . It made me dizzy .",
+   "year": 2015,
+   "verified": true,
+   "id": 204
+  },
+  {
+   "rating": 1,
+   "title": "backlights stopped working!",
+   "text": "it was an amazing keyboard and it still feels great. however, 2 years later the backlights don't work and I can't upgrade or downgrade the firmware. Bluetooth doesn't even work now either. I've tried everything to fix this keyboard. I loved my Anne Pro 2 but it's not worth the money as it doesn't last very long.",
+   "year": 2022,
+   "verified": true,
+   "id": 205
+  },
+  {
+   "rating": 5,
+   "title": "Great game to play",
+   "text": "SO much fun to play with family & friends. We're really enjoying it & highly recommend this game if you enjoy karaoke.",
+   "year": 2013,
+   "verified": true,
+   "id": 206
+  },
+  {
+   "rating": 3,
+   "title": "A family of games for a family of people",
+   "text": "The following are a list of the games. This game pack is just all right, and the game is very dated, though. Blackjack, Totem Slots, Monster Madness Slots, Pearly Deep Slots, Neon Luau Slots, Sun Catcher Slots, Double Down Video Poker, Jacks or Better Video Poker, Joker's Wild Video Poker, 10's or Better Video Poker, Deuces Wild Video Poker, Reversi, Chess, Backgammon, Checkers, Dominoes, Klondike Solitaire, Auld Lang Syne Solitaire, Calculation Solitaire, Scorpion Solitaire, Flower Garden Solitaire, Spades, Go Fish, Hearts, Old Maid, Crazy Eights",
+   "year": 2004,
+   "verified": false,
+   "id": 207
+  },
+  {
+   "rating": 1,
+   "title": "I'm not sure if I got a faulty product, ...",
+   "text": "I'm not sure if I got a faulty product, but it doesn't fit into the headphone jack properly and therefore the sound cuts in and out.",
+   "year": 2016,
+   "verified": true,
+   "id": 208
+  },
+  {
+   "rating": 5,
+   "title": "The best model in the DS family.",
+   "text": "This model is worth buying asap, it's the best model in the DS family. Very high quality of materials and construction, the screen resolution and depth are amazing. 3DS XL has bigger screens but keeps the same resolution! That means less detail and visible larger pixels, overall cannot match the picture quality of Nintendo 3DS model. The most successful model in the family.",
+   "year": 2014,
+   "verified": true,
+   "id": 209
+  },
+  {
+   "rating": 1,
+   "title": "Almost perfect",
+   "text": "The headset seems to drop volume depending on certain movements when doing things in between a game or even during one most times, took me awhile to figure out what was happening but it seems to drop my volume all the way to zero so I have to fight with it during games to put it back up before an enemy player finds me...not fun lol, it's a small issue that gets very annoying when it's this repetitive and shouldn't be happening for a headset this expensive. What a shame will most likely search for other brands after this.",
+   "year": 2020,
+   "verified": true,
+   "id": 210
+  },
+  {
+   "rating": 3,
+   "title": "If this is your first time playing this game...",
+   "text": "you will be defeated - alot. The game is too hard for me. But I am going to keep at it until I can play decently. Thankfully, most of the time, it is just me, hubby and the dogs in the house so I can play without anyone seeing how lousy I am. I am going to have to get my grandson to come over and help me.",
+   "year": 2018,
+   "verified": false,
+   "id": 211
+  },
+  {
+   "rating": 5,
+   "title": "Great mouse for a pretty good price.",
+   "text": "Fit: Fits my hand really well. Feel: It feels well made. The weight is just right. Functionality: Very responsive. I haven't had any issues.",
+   "year": 2017,
+   "verified": true,
+   "id": 212
+  },
+  {
+   "rating": 2,
+   "title": "Difficult to plug in units into the dock",
+   "text": "I bought this because it looked like something my son could handle on his own. Nope. Even I have trouble plugging the game remotes in - and they don't stay plugged in - they're easily knocked out. I give 2 stars because it does charge the units.",
+   "year": 2013,
+   "verified": true,
+   "id": 213
+  },
+  {
+   "rating": 5,
+   "title": "Great",
+   "text": "I have trouble with using the keyboard for games and this solved that problem. Great product if you like the 360 ease of use, but enjoy pc games. I've only used it on Skyrim so far but both my husband and myself are satisfied with the way it works.",
+   "year": 2011,
+   "verified": false,
+   "id": 214
+  },
+  {
+   "rating": 2,
+   "title": "Bought from FNP OUTLET worked half way through then just ...",
+   "text": "Bought from FNP OUTLET worked half way through then just quit and will not start back up.So now have to purchase another one.So becarefull of this buyer.",
+   "year": 2017,
+   "verified": true,
+   "id": 215
+  },
+  {
+   "rating": 4,
+   "title": "but works great otherwise! The hassle is totally worth the cheaper ...",
+   "text": "Can be difficult to get the controllers in and out, but works great otherwise! The hassle is totally worth the cheaper price tag! I would totally buy again!",
+   "year": 2018,
+   "verified": false,
+   "id": 216
+  },
+  {
+   "rating": 4,
+   "title": "Right price and came on time",
+   "text": "Thought this would arrive after holiday, but it came on Christmas Eve. The condition was perfect and the price low compared with other choices. Just right.",
+   "year": 2013,
+   "verified": true,
+   "id": 217
+  },
+  {
+   "rating": 2,
+   "title": "The microphone breaks easily",
+   "text": "Everything is great except don't buy. I have owned 3 in 4 years and each time the microphone breaks. I didn't realize how many I bought till I got the renewed one and it was broke making it #4 in 4 years.",
+   "year": 2022,
+   "verified": true,
+   "id": 218
+  },
+  {
+   "rating": 2,
+   "title": "Was not entirely clear on their website if it worked ...",
+   "text": "Was not entirely clear on their website if it worked with wireless Xbox 360 controller. It doesn't. Sooooo, had to return it and honestly it is the same price as a new wireless Xbox One controller so there was no real savings or benefit. Not to mention it would only work with one if it worked. Just buy a new controller and save yourself the hassle and an open USB port.",
+   "year": 2017,
+   "verified": true,
+   "id": 219
+  },
+  {
+   "rating": 3,
+   "title": "Steep learning curve for target audience",
+   "text": "I have a 6 & 8 year old that both like minecraft as well as the lego Xbox games so I thought this would be fun. It has a steep learning curve and they had a hard time controlling the tools used to create the world. I had to try to figure it out for them several times and eventually started the whole game over because they had built several mountains and holes and the game would not let them move to the next mission. I hope it gets better, if so I will update this review.",
+   "year": 2017,
+   "verified": true,
+   "id": 220
+  },
+  {
+   "rating": 5,
+   "title": "Fits Switch and works well",
+   "text": "I actually got this for our switch, we don't have a steam deck, but it does fit as the description says it would? The fans work well, hopefully it holds up for long term.",
+   "year": 2022,
+   "verified": false,
+   "id": 221
+  },
+  {
+   "rating": 4,
+   "title": "Fine once the correct driver was installed",
+   "text": "I'm really enjoying the Action Replay DS. I had a problem with the installation -- I wanted to update the codes and my computer didn't recognize my DS. I had it search for an appropriate driver and it found one called NDS and it's been fine since. Highly recommended for those gamers who enjoying playing but could use a little help.",
+   "year": 2007,
+   "verified": false,
+   "id": 222
+  },
+  {
+   "rating": 2,
+   "title": "Returned",
+   "text": "Everyone is DIFFERENT. I may be a cult of one, but I did not like the Das 4 Keyboard. I returned the Das and bought a Deck 87. Everything I like about the Deck 87 the Das lacked. The Deck is backlight. The Deck is much smaller. The Deck has a much more forgiving feel to it. The Das for the Mac is more \"Mac-like\" out of the box. With the Deck 87 you must rearrange some of the keys using System Preferences.",
+   "year": 2015,
+   "verified": true,
+   "id": 223
+  },
+  {
+   "rating": 2,
+   "title": "Not for dark environments (essential) model.",
+   "text": "This is for the non backlight essential version. The keyboard itself is great! Types great! But a HUGE drawback for someone who does not touch type and needs to see the keys. Who in their right mind uses grey lettering on black keys!?!? Unless you have a strong light pointed at the keyboard good luck trying to see the keys. In the middle of a game you feel stressed as you can't find that obscure key. I got mine as a flawless refurb and if I knew how to type it would be a fantastic kbd.",
+   "year": 2017,
+   "verified": false,
+   "id": 224
+  },
+  {
+   "rating": 3,
+   "title": "Very pleased",
+   "text": "I have used this mouse for both work and gaming. I keep it in eco mode (RGB turned off) and it lasts for weeks at a time. I just plug it in over night once and a while and no issues. You can even use it while plugged in, but it is not as nice as wireless functionality. UPDATE to 3 STARS After 4 months of use the left click is now squeaky. Not impressed by that.",
+   "year": 2020,
+   "verified": true,
+   "id": 225
+  },
+  {
+   "rating": 5,
+   "title": "Worth It, Scary, Frustrating.",
+   "text": "I am writing this review, to offset those claims of The Evil Within that simply come from fps, call of duty fan boys. Really great game. Design is like no other to-date. Tango has got it down. I found the game fun, scary and yes, frustrating. The story is great along with how the game continues to flow through all the level changes and creatures encountered. Don't surf amazon giving games bad reviews cause your simply another sheep who plays call of duty.",
+   "year": 2014,
+   "verified": false,
+   "id": 226
+  },
+  {
+   "rating": 3,
+   "title": "Okay overall",
+   "text": "The stand is great overall. It holds my headphones which is the intended purpose. The thing that was a little confusing was that there are 3 designs on the base that would lead you to think they are buttons of some sort to maybe turn on and off the lights. The circles on the base are purely for looks. If the product could be wireless that would be an added bonus and would make the selling price of $30 be worth the money. The various lights are good to look at and did add some character to the stand. Should you pay full price? Not in my opinion. As the product is now, the price of $15 is more accurate.",
+   "year": 2022,
+   "verified": false,
+   "id": 227
+  },
+  {
+   "rating": 4,
+   "title": "Very great value, a must buy",
+   "text": "Just received this today. I am very impressed. Everything seems durable and made to last. The screen protector fits perfectly. The cover fits well too. I'm just super impressed at what I got for the price. You can't beat it. My only complaint is that one of the two screen protectors had a crack in it. Even then, though, this is still a great buy. One tempered glass screen protector for a Switch can cost you $8 alone. All in all, I'm very pleased with this purchase.",
+   "year": 2020,
+   "verified": true,
+   "id": 228
+  },
+  {
+   "rating": 2,
+   "title": "Good quality but not for a Switch Lite",
+   "text": "This skin is packaged nice and looks like it will be good quality. But the skin I received is for a regular Switch and not for a Switch Lite.",
+   "year": 2020,
+   "verified": true,
+   "id": 229
+  },
+  {
+   "rating": 4,
+   "title": "Burnout",
+   "text": "I like this game. There are a lot of races and stunts. And if you chose you can drive around and explore, or select a game at anytime. You are not forced to go from one event to the next. My all time favorite though is still Burnout Revenge for PS2. But this game is still fun.",
+   "year": 2011,
+   "verified": true,
+   "id": 230
+  },
+  {
+   "rating": 4,
+   "title": "Great Game",
+   "text": "The ping pong game is very addicting! The cow racing game and shooting game are great when 2 people are playing. Too bad this game doesn't have a 4 player mode.",
+   "year": 2008,
+   "verified": false,
+   "id": 231
+  },
+  {
+   "rating": 1,
+   "title": "Doesn't work without internet",
+   "text": "The software will not load or work without an active internet connection so no custom programming if it can't phone home.",
+   "year": 2021,
+   "verified": true,
+   "id": 232
+  },
+  {
+   "rating": 5,
+   "title": "Love it",
+   "text": "This is a very neat little mouse. I really like the way that you can customize it's function and look. I added the weights, because they just felt better that way. Love the pretty lights. Everything functions as expected. I highly recommend it.",
+   "year": 2022,
+   "verified": false,
+   "id": 233
+  },
+  {
+   "rating": 3,
+   "title": "Sometimes works. But more than often it doesn't.",
+   "text": "Worked but very rarely. I Had to fiddle with the cords for a long time just to get the games to read each other to attempt a Pokémon trade. Maybe traded 5 Pokémon before the cord never wanted to work again.",
+   "year": 2021,
+   "verified": true,
+   "id": 234
+  },
+  {
+   "rating": 5,
+   "title": "For my daughter",
+   "text": "I bought this for my daughter and she loves it. It came as ordered and worked perfectly from the start.",
+   "year": 2013,
+   "verified": true,
+   "id": 235
+  },
+  {
+   "rating": 2,
+   "title": "Disappointing mouse",
+   "text": "Not crazy about this one. On a positive note, the main buttons are quiet, and it seems decently well-built for the price. However, the side buttons are not quiet at all; they are regular loud clicky buttons. There appears to be no option to turn off the RGB lighting or even to select one color for it to stay on; instead the lights are constantly cycling through colors. The top surface of the mouse, i.e. where the main buttons are, is extremely, disconcertingly slick; I found it unpleasant.",
+   "year": 2022,
+   "verified": true,
+   "id": 236
+  },
+  {
+   "rating": 5,
+   "title": "Love everything about this console!!",
+   "text": "It's perfect! I play it all the time!! I love me some donkey Kong and Yoshi's island... I'm also playing some new games that I didn't play as a child. Donkey Kong was my favorite as a child and still a favorite as an adult!! Nostalgia at it's finest",
+   "year": 2018,
+   "verified": true,
+   "id": 237
+  },
+  {
+   "rating": 3,
+   "title": "Too easy",
+   "text": "This game is way too easy. I beat it in about 3 hours with all of the stars and stamps they have you collect. I'd say this game would be a challenge for a 6 year old, but 6 year old's aren't looking for challenges in video games. A fun multiplayer game though.",
+   "year": 2016,
+   "verified": false,
+   "id": 238
+  },
+  {
+   "rating": 4,
+   "title": "Love It!!",
+   "text": "It is a great combo of Wii Active and Wii Active More Workouts along with some new content. It is not completely hands free. This is highly annoying especially when you have edited the weight option so that you can use hand weights instead of the resistance band. Holding a hand weight and remote in the same hand...ouch! Also you have to keep moving the remote so that it wont go off in the middle of an exercise. Finally the personal trainer does not give cues in a manner that allows you to transition between moves during an exercise. Apart from those issues its a great game. I have lost 9 lbs so far with it.",
+   "year": 2012,
+   "verified": true,
+   "id": 239
+  },
+  {
+   "rating": 3,
+   "title": "Keeps my desk clear, but a bit loud and wish it didn't use the front USB port.",
+   "text": "Great Little PS4 stand for those of us who Battle with Desktop real estate management. The fans are quite a bit loud though, and I usually have to throw on some headphones to drowned out the sound, so dont expect it to be quiet! I also think the placement of the USB port that powers the stand isn't great. I would have preferred it to be in the back. I am glad that this supports a ps4 pro and do use it regularly Cheers!",
+   "year": 2018,
+   "verified": true,
+   "id": 240
+  },
+  {
+   "rating": 5,
+   "title": "Took days to find it but They loved it",
+   "text": "An easy purchase but they never tell you that the digital code will be sent to your email and when you find that email you need to click the brown button that says Your games and software library and that is where you will see your digital code !",
+   "year": 2019,
+   "verified": true,
+   "id": 241
+  },
+  {
+   "rating": 2,
+   "title": "Boring",
+   "text": "I purchased this game and have played it a few hours. Super basic, easy and confusing. Expected a lot more with the hype.",
+   "year": 2019,
+   "verified": true,
+   "id": 242
+  },
+  {
+   "rating": 3,
+   "title": "A step backwards for this franchise...",
+   "text": "I'm not sure what went wrong here. Maybe they changed developers or production companies? This game plays nothing like the last two: - the graphics are worse - the AI is weak - the weapons are crummier - The game play overall is not as good I still enjoyed the game but FEAR 2 was much better.",
+   "year": 2011,
+   "verified": false,
+   "id": 243
+  },
+  {
+   "rating": 2,
+   "title": "You get what you pay for.",
+   "text": "Arrived in a padded envelope, which had gotten bent in the mail so all of the screen protectors were bent on the edges or had folds that left bubbles. Bottom of protector wrong shape for the Galaxy S3 - fits but leaves a weird unprotected area next to the 'home' button. Went on easy enough, came off easily enough, which was good because I had to use all of them in the package to find one with the least amount of bends/folds and subsequent bubbles. You get what you pay for, I guess. Next time I think I will spend more money and get a better screen protector.",
+   "year": 2016,
+   "verified": true,
+   "id": 244
+  },
+  {
+   "rating": 5,
+   "title": "Comes with a case to keep everything together.....",
+   "text": "This is a handy kit to have around for cleaning my camera. It's not a super high quality kit by any means, but it works and it's nice to have everything together. It all comes within a zippered case. Some of the items will need to be replaced as they're used(similar to a first aid kit), but it's a great start.",
+   "year": 2021,
+   "verified": false,
+   "id": 245
+  },
+  {
+   "rating": 5,
+   "title": "A present for my adult daughter on her birthday",
+   "text": "We are all kids at heart, LOL and my daughter indicated to me that she was waiting for this to come out on the market. It came out just in time to purchase for her Birthday. She just loved it! Great price and super fast shipping.",
+   "year": 2013,
+   "verified": true,
+   "id": 246
+  },
+  {
+   "rating": 1,
+   "title": "Well though out game, but does not deliver.",
+   "text": "Well though out game, but does not deliver. Very very grindy. You must get attuned twice to enjoy raiding in this game. Good luck getting two 20 man groups attuned. Most people like myself included gave up on this game. I lost interest very very quickly. I would not recommend this game. This is my personal opinion. Not to mention they banned my account the first month in because account was compromised. I did not bother even trying to get it back. The bots can have it. I let my forced subscription expire and haven't touched it since, and do not plan to pick it back up.",
+   "year": 2014,
+   "verified": false,
+   "id": 247
+  },
+  {
+   "rating": 4,
+   "title": "I am stupid",
+   "text": "I ordered the pacman thinking it went to 360 and it didn't so I have no idea how well it works or if it is any fun. I will say that it came within days of ordering. So they were ok about my service.",
+   "year": 2007,
+   "verified": true,
+   "id": 248
+  },
+  {
+   "rating": 1,
+   "title": "Completely destroyed case",
+   "text": "This is a very disappointing purchase. The case was completely destroyed and dirty wrapped into an Amazon wearhouse plastic thorn in the bottom The worst purchase I made in a long time, for 3 $ less than the new game price. What a joke!",
+   "year": 2021,
+   "verified": true,
+   "id": 249
+  },
+  {
+   "rating": 1,
+   "title": "It's hallow , fans inside is so cheap",
+   "text": "I did not like that it look and felt so cheap for that price but then again it was a cheap price so Shame on me lol",
+   "year": 2021,
+   "verified": true,
+   "id": 250
+  },
+  {
+   "rating": 3,
+   "title": "Meh",
+   "text": "I am not a big fan of violent video games, so I try to find ones that are fun and challenging without being gruesome. This game is definitely challenging, but I couldn't seem to get the hang of it. I'd think I did well in a level, and it would still mock me for how lame the size of my completed ball was. I don't know what I was doing wrong and there didn't seem to be any advice on how to get better. I'm not sure if I was just super terrible at this game or what, but it only held my interest for a few attempts before it was more frustrating than fun.",
+   "year": 2013,
+   "verified": true,
+   "id": 251
+  },
+  {
+   "rating": 3,
+   "title": "password troubles",
+   "text": "this was a fun game for the first two days or so then it wasn't worth the trouble for me to get into, password kept saying unaccepted, and made me make a new one like four or five time, and the ones they give you are lame ones that are hard to type easily. I did like the game though and would have given it a four if it wasn't for the password trouble.",
+   "year": 2012,
+   "verified": true,
+   "id": 252
+  },
+  {
+   "rating": 4,
+   "title": "Kicks butt!",
+   "text": "I really like this fight stick. It kicks butt right out of the box! I must say that I'm modding this stick. I've already bought all the \"brand name\" buttons and stick to modify this stick but I've played with it offline and online just to try it and I can tell you that it's a solid stick and I have kicked some butt with the original parts. I recommend this stick to anyone who's into fighting games like SSF or SFXT. It's a nice stick. If you want to mod it or play it straight from the box. I own a HORI Soul Calibur V and a Mad Catz MLG Arcade Stick and I can tell you that this stick is OK!",
+   "year": 2013,
+   "verified": true,
+   "id": 253
+  },
+  {
+   "rating": 1,
+   "title": "They will break easy and most likely not work",
+   "text": "I have two pairs of these , both of them are for my 12 year old son. First one he broke the microphone write off in a week the wires came undone I said ok let me buy a second one he just opened them for Xmas and they do not work at all.",
+   "year": 2018,
+   "verified": true,
+   "id": 254
+  },
+  {
+   "rating": 2,
+   "title": "Beware of the screwdriver",
+   "text": "Strips the original screws in the switch almost immediately. I can't replace the other side because the driver has stripped the screw and I have no easy way to take it out. All of the other products in this kit are great but what's the point if I can't take apart the switch to use them?",
+   "year": 2019,
+   "verified": true,
+   "id": 255
+  },
+  {
+   "rating": 1,
+   "title": "WORST SIM EVER !!! don't waste your money grab a Logitech g923",
+   "text": "Thrustmaster not only is morbidly expensive but their product doesn't hold up checked internals myself after they gave me a hassle with the warranty...needless to say very poor manufacturing capability saw so many burnt spots in different areas i couldn't count with my hands (keep in mind I just got this and only played it for 4hrs over the last month and 2 days ac cooled constantly and never left on or plugged in after finished) VERY disappointing they let this slip by and will definitely be sticking with Logitech from now on...TRUE-FORCE IS WAAAAAAY BETTER !!!!!",
+   "year": 2022,
+   "verified": false,
+   "id": 256
+  },
+  {
+   "rating": 1,
+   "title": "It doesn't even plug into the console!",
+   "text": "I tried to plug it into my Game Boy Color and it doesn't match the port. Totally disappointed, as it says clearly on the packaging that it's compatible with GBC and GBA. Don't waste your money.",
+   "year": 2017,
+   "verified": true,
+   "id": 257
+  },
+  {
+   "rating": 4,
+   "title": "... for PC and now for Xbox One and much happier with the performance and reliability of the game",
+   "text": "I have purchased this game for PC and now for Xbox One and much happier with the performance and reliability of the game. There are still some cord connection and pickup issues once in awhile.",
+   "year": 2017,
+   "verified": true,
+   "id": 258
+  },
+  {
+   "rating": 2,
+   "title": "Boring",
+   "text": "Just couldn't get into this game. It was boring. I only played for a little while and it just didn't hold my interest. I had just finished playing Syberia before this one so maybe that had something to do with it.",
+   "year": 2005,
+   "verified": false,
+   "id": 259
+  },
+  {
+   "rating": 3,
+   "title": "Great deal before the price increase",
+   "text": "Purchased this on Oct 21. Took about a week to arrive, and when I came back to leave feedback, the price had essentially doubled. It was a great deal at the time! Popped it in, the system recognized it, and in less than a minute the system was ready to go. It had 228 GB left after the necessary files and formatting that the system does. If the price remained the same, I would highly recommend this, but after this price increase, if I was buying now, I would just spend a few $$ more and get the name brand hard drive. It's no longer a good deal at the new price. If the price had stayed reasonable it would have gotten 5 stars.",
+   "year": 2011,
+   "verified": true,
+   "id": 260
+  },
+  {
+   "rating": 2,
+   "title": "Rolling the dice",
+   "text": "I've owned them for less than 2 months and the sound and mic are both insanely glitchy or just flat out stop working all together. There are no drivers available to fix them, it's pretty aggravating to use and troubleshoot. Genuinely bummed out about these.",
+   "year": 2017,
+   "verified": true,
+   "id": 261
+  },
+  {
+   "rating": 1,
+   "title": "Had this product for only two months and it is ...",
+   "text": "Had this product for only two months and it is already broken. Can't figure out how to return this or get a replacement. It very light and cheap and if you need to remove it from the lens often it is not durable.",
+   "year": 2018,
+   "verified": true,
+   "id": 262
+  },
+  {
+   "rating": 3,
+   "title": "Cool idea",
+   "text": "This is a very basic keyboard that lights up pretty. It doesn't have much ergonomic benefit and I was only able to use it a couple months before several keys started sticking. Not efficient for a daily typer.",
+   "year": 2021,
+   "verified": true,
+   "id": 263
+  },
+  {
+   "rating": 1,
+   "title": "Sid Meier's Civilization V",
+   "text": "I sent the game back to Amazon for a credit after realizing how ubtrusuve and heavy handed the software requirements were. I don't want to link to websites and add technology I don't need. My thanks to people whose similar thoguhts I read on Amazon before opening the package.",
+   "year": 2010,
+   "verified": true,
+   "id": 264
+  },
+  {
+   "rating": 1,
+   "title": "Product was described as being in \"Good\" condition. It ...",
+   "text": "Product was described as being in \"Good\" condition. It arrived with the cd scratched all over the place and fingerprints off the back. The playstation can't even recognize it. It's completely unplayable. Will be hopefully be able to return this with no issues.",
+   "year": 2017,
+   "verified": true,
+   "id": 265
+  },
+  {
+   "rating": 4,
+   "title": "Fun games! Takes you back...",
+   "text": "This really takes me back. It has the games we used to play on our Atari 2600. They are exactly as they were back when we had one growing up. This unit comes with the joysticks, which are identical to the originals. If I could complain about one thing, it would be the time it takes to find and scroll through the games. Once you are in a game, it works perfectly. You need a composite video jack for this particular model. I believe the newer ones do HDMI, etc., but not this one.",
+   "year": 2016,
+   "verified": true,
+   "id": 266
+  },
+  {
+   "rating": 2,
+   "title": "Doesn't fit G933 or USB dongle",
+   "text": "This case is okay at best for storing or traveling with your headphones. I bought this for my Logitech G933 headset and they barely fit in the case you actually have to squeeze them together pretty hard to get them In there. The USB dongle doesn't even remotely fit in the slot so I just have it in the ear cup. If this is the only option you can afford it's alright, but I would definitely pick something different if you actually want something fits like it's supposed to.",
+   "year": 2020,
+   "verified": true,
+   "id": 267
+  },
+  {
+   "rating": 2,
+   "title": "First time with this company",
+   "text": "The headset was comfy and the audio worked fine but I was unable to communicate with my buddy while playing Xbox. I could hear him but he couldn't hear me even though everything was setup as it should be, not sure so I returned and tried a different company...I currently use the latest astro a50s and love them but $$$",
+   "year": 2021,
+   "verified": true,
+   "id": 268
+  },
+  {
+   "rating": 3,
+   "title": "interesting, install problems",
+   "text": "problems installing, solved by rebooting. But it has definitely affected some of my other games (chess no longer has marble option, for example).",
+   "year": 2015,
+   "verified": true,
+   "id": 269
+  },
+  {
+   "rating": 3,
+   "title": "Great graphics & premise.... babysitting level broken",
+   "text": "I think the graphics & storyline in this game are great. I love everything about the Playmobil line, so it was nice to have the world come to life. My only problem with this game is the there seemed to be a glitch involving the babysitting scenario. Laura was supposed to get something for her baby sibling to stop it from crying. Well I got the item & the baby stopped crying, but Laura's mother kept repeating, \"They baby is still crying.\" It wouldn't allow me to advance to the next scenario.",
+   "year": 2011,
+   "verified": false,
+   "id": 270
+  },
+  {
+   "rating": 2,
+   "title": "It's boring as hell",
+   "text": "It's boring as hell. The combat system is too simple it didn't keep my interest past the introduction. Only thing you might like is anime women with big boobs that jiggle in cut scenes.",
+   "year": 2016,
+   "verified": true,
+   "id": 271
+  },
+  {
+   "rating": 5,
+   "title": "best fire emblem to date",
+   "text": "I've played them all, and this fire emblem game is the best one yet. Story and music is so much better. The world is large, great and very well fleshed out characters.",
+   "year": 2019,
+   "verified": true,
+   "id": 272
+  },
+  {
+   "rating": 1,
+   "title": "Light goes out, have to unplug.",
+   "text": "Light goes out and I am unable to turn on with FN key. Have to unplug it then plug it back in. Has now died after 2 months, LEDs no longer work and keys are having problems.",
+   "year": 2017,
+   "verified": true,
+   "id": 273
+  },
+  {
+   "rating": 3,
+   "title": "Pros and cons",
+   "text": "The rubber on the sides started dissolving and rubbing off; Otherwise, the hardware itself is great. Also, I am not a fan of needing to login yo peripheral software.",
+   "year": 2020,
+   "verified": true,
+   "id": 274
+  },
+  {
+   "rating": 1,
+   "title": "In my experience you wont resolve your issues repl with this product. You w",
+   "text": "I installed the replacement with high hopes that I actually fixed my remote and it was fine for the first two day. By the third day I noticed my right bumper was loose from its main adapter which also holds the left bumper in place. This resulted in both bumpers not always lining up to hit the button on the inside of the remote and the bumper hooks with keep the bumpers snug to the remote was a non factor resulting in free falling bumpers if im in intense game mode situations",
+   "year": 2021,
+   "verified": true,
+   "id": 275
+  },
+  {
+   "rating": 1,
+   "title": "Constant headache",
+   "text": "It's been a constant headache. Keys all have a chatter (repeated keydown) malfunctioning. I looked it up and it's a common issue in this model. There's a solution using a 3rd party software that limits the keydowns, which is not ideal either. But... I also have to clean the keys from time to time because they stop working. It worked fine for less than a week, do not waste your money on this.",
+   "year": 2023,
+   "verified": false,
+   "id": 276
+  },
+  {
+   "rating": 1,
+   "title": "Don't Buy",
+   "text": "If I could give this zero stars I would. I purchased this Xbox for my son for Christmas but when he tried to use it didn't work. Huge bummer on Christmas Day! They did work with me and sent me another but now it's only been used for 6 months and it's been randomly turning off when he plays it. Waste of money!!",
+   "year": 2020,
+   "verified": true,
+   "id": 277
+  },
+  {
+   "rating": 1,
+   "title": "Disappointed kids everywhere",
+   "text": "Yep, broken :-( Even PERMANENTLY broke the FREE App version. (Android: Nexus 7 Tablet, nothing else installed on it yet). And is now messing with the Nexus software itself. Absolute fail Activision. ESPECIALLY since your game app relentlessness encourages kids to demand the starter pack from their parents. Since this was our first purchase of Skylanders, we're at a good spot to quit already. Now that our 4YO can't play at all, anyway. He's too young to be into real gaming (like the xbox).... So were considering abandoning Skylanders and waiting on Lego Dimensions.",
+   "year": 2015,
+   "verified": false,
+   "id": 278
+  },
+  {
+   "rating": 2,
+   "title": "Look at pic close",
+   "text": "Not too impressed to say the least. Picture makes it look like you're getting 2 extended grips, but there is only one one-size-fits-most-bears stick. Any slight misdirection of the mammoth tusk stick and it falls off. Plus side though is they are pretty sturdy and color matched the special edition orange controller I have.",
+   "year": 2019,
+   "verified": true,
+   "id": 279
+  },
+  {
+   "rating": 4,
+   "title": "I guess he likes it",
+   "text": "I bought this for my husband. The little statue thingy is cute (I told him he should use it as a profile picture because he doesn't post any of himself. Joke of course because I know that violates copyright). I guess he likes the game. He's quick to complain when he doesn't like a game and he hasn't said anything about it so....",
+   "year": 2013,
+   "verified": true,
+   "id": 280
+  },
+  {
+   "rating": 1,
+   "title": "Not as described",
+   "text": "The picture shows a disc that was supposed to be included. It was not and by looking at other reviews I am not alone. You should change your description or change the picture. I haven't decided if it's worth packaging it and taking it to a ups drop off or not.",
+   "year": 2013,
+   "verified": true,
+   "id": 281
+  },
+  {
+   "rating": 2,
+   "title": "Mouse is just keyboard still working for now",
+   "text": "mouse died within couple weeks. Gave it two stars because keyboard still working. Problem with the mouse not sure how describe this ... Noisy switches? basically you hold button and try move window at some point window stopped move and you now selecting something. Bought old and reliable MS business mouse.",
+   "year": 2018,
+   "verified": true,
+   "id": 282
+  },
+  {
+   "rating": 3,
+   "title": "Downloaded just for command and conquer generals. Seems to ...",
+   "text": "Downloaded just for command and conquer generals. Seems to have had some issues integrating with my PC, along with saving sync. I think it is an issue with Origin via ea games.",
+   "year": 2015,
+   "verified": true,
+   "id": 283
+  },
+  {
+   "rating": 2,
+   "title": "Worst Version of the Sims",
+   "text": "**My review is based on the game, not the physical copy** The worst edition of EAs The Sims. The gameplay is terrible, the interface confusing and the way the Sims themselves are drawn is ridiculous. Why do they all look alike no matter how many different families you have? And worst of all must be the glitches this game has- I lost entire generations of families because the game froze as it was saving and I had to exit out. Sims 2 was the best and any version beyond is just going downhill. If you play Sims 2 please stick with it.",
+   "year": 2019,
+   "verified": true,
+   "id": 284
+  },
+  {
+   "rating": 4,
+   "title": "Weird, Wacky, full of grubs",
+   "text": "I enjoyed this on GamePass. Absolutely sucked at it and only just got a feel for the controls when the game was pulled. It is a game that's fun. Yay things that are fun. Yay games.",
+   "year": 2023,
+   "verified": true,
+   "id": 285
+  },
+  {
+   "rating": 5,
+   "title": "Pro Skater 2",
+   "text": "Wow well all i can say about this game is, I grew up on this game. On my Pandora when music comes on from this game I can still say that was on that game. I remember being in the 5th Grade playing this game. Truly a classic game for any ages. I grew up on the Nintendo 64. Great game recommended, it is just a classic skater game no stupid storyline to go along with it. Sincerely, Brad A. Key",
+   "year": 2011,
+   "verified": false,
+   "id": 286
+  },
+  {
+   "rating": 5,
+   "title": "Charges via USB-C, plus some good changes",
+   "text": "These are good third-party replacement controllers if you don't want to spend the money to buy the official Nintendo set. As noted in the product information, these do not charge by attaching to the Switch console (though you can still attach them to the console if you're playing handheld), but rather with a provided USB-C cable. Some other positive differences: they are slightly wider so they fit better in your hand, the + and - buttons have been moved down to make them easier to reach, and the left controller has a D-pad instead of four separate buttons.",
+   "year": 2020,
+   "verified": true,
+   "id": 287
+  },
+  {
+   "rating": 5,
+   "title": "Nice features",
+   "text": "I use Xbox one for with this headset and the sound is not as good as other headsets I usually use but this one has more useful features than others like it has a lift up to mute microphone, or bendable ear pads if your not using them.",
+   "year": 2019,
+   "verified": false,
+   "id": 288
+  },
+  {
+   "rating": 4,
+   "title": "Better than any in saints row series but still a ...",
+   "text": "If there ever was an 8 out of 10 this is it. Better than any in saints row series but still a poor man's GTA 5.",
+   "year": 2014,
+   "verified": false,
+   "id": 289
+  },
+  {
+   "rating": 5,
+   "title": "Kids Love This Game",
+   "text": "We were looking for something that would keep our kids active during winter months when they cannot go outside much. They love this game and it really wears them out. Excellent exercise and really provides them a good all around workout.",
+   "year": 2012,
+   "verified": true,
+   "id": 290
+  },
+  {
+   "rating": 3,
+   "title": "Remote",
+   "text": "The blue remote does not work when you try to bowl with it, something is wrong, but it picks up movement for just dance. I have not had problems from the pink one.",
+   "year": 2010,
+   "verified": true,
+   "id": 291
+  },
+  {
+   "rating": 4,
+   "title": "Cute skin and case for Nintendo Switch",
+   "text": "Got this for my 10 year old daughter. She really likes the strawberry pattern. The skin fits the switch well and the device is able to charge while the skin is on. The case is solid and has a built-in game holder which is nice too. All the accessories fit in the case which is helpful with preventing loss of items.",
+   "year": 2023,
+   "verified": true,
+   "id": 292
+  },
+  {
+   "rating": 1,
+   "title": "Dont waste money",
+   "text": "Waste of money. You can't dock with this. The plastic is super thin. It falls off the joy con's",
+   "year": 2021,
+   "verified": true,
+   "id": 293
+  },
+  {
+   "rating": 4,
+   "title": "Fits perfect ..seems good right now will see what happens in time",
+   "text": "Very nice ..perfect fit.install took less than 10 mins. Also adds a bit of grip. The images dont look like they will come of anytime soon..BUT I DIDNT RECEIVE IT ON THE DAY I WAS SUPPOSED TO.",
+   "year": 2018,
+   "verified": true,
+   "id": 294
+  },
+  {
+   "rating": 1,
+   "title": "Definitely not new. My son played them for a ...",
+   "text": "Definitely not new. My son played them for a few min before the analog sticks broke. Sending back immediately",
+   "year": 2016,
+   "verified": true,
+   "id": 295
+  },
+  {
+   "rating": 5,
+   "title": "ty",
+   "text": "nice really enjoyed this my older brother turned me on to this game i like it takes awhile but very great and worth to enjoy ty",
+   "year": 2019,
+   "verified": true,
+   "id": 296
+  },
+  {
+   "rating": 3,
+   "title": "Not bad, but was hoping for a more tight fit",
+   "text": "Not a bad skin/sleeve, but the fit is a little loose on the controller. It makes using the direction pad and buttons a challenge to use sometimes. Once the thumb grips are properly on, they fit rather well.",
+   "year": 2019,
+   "verified": true,
+   "id": 297
+  },
+  {
+   "rating": 4,
+   "title": "Great game, same content as before",
+   "text": "I love the game but a lot of the content is just reused from previous versions. I love being able to fish, catch bugs, and go diving. The downfall is you get to go to this island where you can pretty much catch all of the bugs and fish before the seasons turn.",
+   "year": 2014,
+   "verified": true,
+   "id": 298
+  },
+  {
+   "rating": 1,
+   "title": "bought one, layout was wrong and ordered a replacement, also the layout was wrong",
+   "text": "The controller layout for the switch is wrong. i guess they had an issue on an entire batch because i ordered two replacements and both came out with the layout wrong. Now it says its currently unavailable. good thing they caught it. hopefully it gets fix. overall it looks promising, i will change my review once and if they decide to send me a replacement with the correct layout.",
+   "year": 2019,
+   "verified": true,
+   "id": 299
+  },
+  {
+   "rating": 2,
+   "title": "Pace is just too fast to be any fun.",
+   "text": "I only got this yesterday but have tried to play it several times. It's very confusing compared to the Mirai DX. Even on easy everything is flying by way too fast and the buttons you are supposed to push are complicated (more than one at a time in some instances. I regret this buy, I love the Mirai DX and also Theaterythym Curtain Call but this game sucks. :(",
+   "year": 2015,
+   "verified": true,
+   "id": 300
+  }
+ ]
+}

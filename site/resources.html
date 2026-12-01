@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resources · PixelPulse</title>
+<meta name="description" content="Every link PixelPulse relies on: official NLTK, spaCy, Pyodide and Netlify documentation, the dataset, the GitHub repository and the step-by-step guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="./"><span class="logo" aria-hidden="true"></span>PixelPulse</a>
+  <nav aria-label="Pages">
+    <a href="./">Dashboard</a>
+    <a href="./#live">Try it</a>
+    <a class="nav-cta" href="resources.html" aria-current="page">Resources</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <p class="eyebrow">Resources</p>
+    <h1>Everything this project <em>relies on</em></h1>
+    <p class="lede">The official documentation for each library, the dataset, the source code and the guide this final exam follows.</p>
+  </section>
+
+  <section class="panel">
+    <header><h2>Project</h2></header>
+    <ul class="res-list">
+      <li><a href="https://github.com/sdksparton/NLPFinal" rel="noopener">GitHub repository: sdksparton/NLPFinal</a><span>All source code, the research docs, the agent team, their skills and their knowledge folders.</span></li>
+      <li><a href="https://claude.ai/artifact/K55JqCeSxXULMmzki6yv73" rel="noopener">Step-by-step guide: NLP Final Exam</a><span>The guide this project follows: research, roles, agents, build, deploy on Netlify.</span></li>
+      <li><a href="https://claude.ai/artifact/NTCut33EUofio3qY7ZNCXQ" rel="noopener">Background guide: build a team of expert agents (Experts21)</a><span>The earlier class guide on subagents, skills, knowledge folders and Netlify.</span></li>
+      <li><a href="https://github.com/sdksparton/NLPFinal/tree/main/docs" rel="noopener">Research docs</a><span>What NLTK does best, what spaCy does best, the dataset, and what Netlify can and cannot run.</span></li>
+      <li><a href="https://github.com/sdksparton/NLPFinal/blob/main/reports/evaluation.md" rel="noopener">Evaluation report</a><span>How accurate VADER and the entity recognizer are on this data, and what was fixed.</span></li>
+    </ul>
+  </section>
+
+  <section class="panel">
+    <header><span class="tag nltk">NLTK</span><h2>NLTK documentation</h2></header>
+    <ul class="res-list">
+      <li><a href="https://www.nltk.org/" rel="noopener">NLTK home</a><span>The Natural Language Toolkit.</span></li>
+      <li><a href="https://www.nltk.org/api/nltk.tokenize.html" rel="noopener">nltk.tokenize</a><span>word_tokenize and sent_tokenize, used to split every review.</span></li>
+      <li><a href="https://www.nltk.org/api/nltk.sentiment.vader.html" rel="noopener">nltk.sentiment.vader</a><span>SentimentIntensityAnalyzer and polarity_scores, used for every sentiment score.</span></li>
+      <li><a href="https://github.com/cjhutto/vaderSentiment" rel="noopener">VADER project (Hutto and Gilbert)</a><span>Where the +0.05 and -0.05 cut-offs come from.</span></li>
+      <li><a href="https://www.nltk.org/api/nltk.probability.html" rel="noopener">nltk.probability</a><span>FreqDist, used for the top words.</span></li>
+      <li><a href="https://www.nltk.org/howto/collocations.html" rel="noopener">Collocations how-to</a><span>BigramCollocationFinder and the likelihood-ratio measure, used for key phrases.</span></li>
+      <li><a href="https://www.nltk.org/howto/corpus.html" rel="noopener">Corpus readers how-to</a><span>The stopwords corpus.</span></li>
+      <li><a href="https://www.nltk.org/data.html" rel="noopener">Installing NLTK data</a><span>punkt_tab, stopwords and vader_lexicon are downloaded during the build.</span></li>
+    </ul>
+  </section>
+
+  <section class="panel">
+    <header><span class="tag spacy">spaCy</span><h2>spaCy documentation</h2></header>
+    <ul class="res-list">
+      <li><a href="https://spacy.io/usage/linguistic-features" rel="noopener">Linguistic features</a><span>Named entities, noun chunks, lemmas and the dependency parse.</span></li>
+      <li><a href="https://spacy.io/models/en#en_core_web_sm" rel="noopener">en_core_web_sm</a><span>The small English model the build uses.</span></li>
+      <li><a href="https://spacy.io/usage/rule-based-matching#entityruler" rel="noopener">EntityRuler usage</a><span>How consoles, brands and game series were added as custom labels.</span></li>
+      <li><a href="https://spacy.io/api/entityruler" rel="noopener">EntityRuler API</a><span>Pattern format and options.</span></li>
+      <li><a href="https://spacy.io/usage/processing-pipelines" rel="noopener">Processing pipelines</a><span>Component order (the ruler sits before the statistical NER) and nlp.pipe.</span></li>
+      <li><a href="https://spacy.io/usage/visualizers" rel="noopener">displaCy visualizers</a><span>The entity and dependency renders shown on the dashboard.</span></li>
+      <li><a href="https://spacy.io/api/annotation" rel="noopener">Annotation specifications</a><span>What labels such as amod, nsubj and acomp mean.</span></li>
+    </ul>
+  </section>
+
+  <section class="panel">
+    <header><h2>Running it: Pyodide and Netlify</h2></header>
+    <ul class="res-list">
+      <li><a href="https://pyodide.org/en/stable/" rel="noopener">Pyodide documentation</a><span>Python in the browser, used by the "Analyze your own review" box.</span></li>
+      <li><a href="https://pyodide.org/en/stable/usage/packages-in-pyodide.html" rel="noopener">Packages built in Pyodide</a><span>NLTK is on the list. spaCy is not, which is why spaCy runs at build time only.</span></li>
+      <li><a href="https://pyodide.org/en/stable/usage/loading-packages.html" rel="noopener">Loading packages in Pyodide</a><span>loadPackage, used to install NLTK in the browser.</span></li>
+      <li><a href="https://docs.netlify.com/build/configure-builds/file-based-configuration/" rel="noopener">Netlify file-based configuration</a><span>netlify.toml: build command, publish folder, environment.</span></li>
+      <li><a href="https://docs.netlify.com/build/configure-builds/manage-dependencies/" rel="noopener">Netlify: manage build dependencies</a><span>How Netlify picks a Python version and installs requirements.txt.</span></li>
+      <li><a href="https://docs.netlify.com/build/functions/overview/" rel="noopener">Netlify Functions overview</a><span>Functions run JavaScript, TypeScript or Go, not Python.</span></li>
+    </ul>
+  </section>
+
+  <section class="panel">
+    <header><h2>Data</h2></header>
+    <ul class="res-list">
+      <li><a href="https://amazon-reviews-2023.github.io/" rel="noopener">Amazon Reviews 2023 (McAuley Lab, UC San Diego)</a><span>The source dataset. PixelPulse uses a 300-review sample from the Video Games category with user IDs removed.</span></li>
+      <li><a href="https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023" rel="noopener">Dataset on Hugging Face</a><span>Where the raw Video_Games file was downloaded from.</span></li>
+      <li><a href="https://arxiv.org/abs/2403.03952" rel="noopener">Hou et al., 2024. Bridging Language and Items for Retrieval and Recommendation</a><span>The paper to cite for the dataset.</span></li>
+    </ul>
+  </section>
+
+  <section class="panel">
+    <header><h2>The agent team</h2><p class="how">Built with Claude Code subagents and skills. Each agent has a knowledge folder of notes taken from the documentation above.</p></header>
+    <ul class="res-list">
+      <li><a href="https://code.claude.com/docs/en/sub-agents" rel="noopener">Claude Code: subagents</a><span>How the agents in .claude/agents are defined.</span></li>
+      <li><a href="https://code.claude.com/docs/en/skills" rel="noopener">Claude Code: skills</a><span>How the skills in .claude/skills are defined.</span></li>
+      <li><a href="https://github.com/sdksparton/NLPFinal/blob/main/docs/expert-roster.md" rel="noopener">Expert roster</a><span>The 13 roles and which skills they share.</span></li>
+      <li><a href="https://github.com/sdksparton/NLPFinal/blob/main/docs/agent-brains.md" rel="noopener">Agent brains</a><span>Each agent's name, model and personality.</span></li>
+      <li><a href="https://github.com/sdksparton/NLPFinal/tree/main/knowledge" rel="noopener">Knowledge folders</a><span>One folder of sourced notes per agent.</span></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="foot">
+  <p><b>PixelPulse</b> · NLP final project · <a href="./">Back to the dashboard</a></p>
+</footer>
+</body>
+</html>

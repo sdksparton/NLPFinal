@@ -1,0 +1,720 @@
+{
+ "method": "Every 3rd entity from en_core_web_sm and every 4th EntityRuler entity (in review order) was checked by hand against the review text. An entity counts as right only when it is a real named thing and the label matches.",
+ "labelled_on": "2026-11-30",
+ "entries": [
+  {
+   "id": 1,
+   "text": "annoyed",
+   "truth": null,
+   "note": "A hashtag word, not a person",
+   "sampled_from": "model"
+  },
+  {
+   "id": 7,
+   "text": "equestrian",
+   "truth": null,
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 17,
+   "text": "USB",
+   "truth": null,
+   "note": "A connector type, not an organization",
+   "sampled_from": "model"
+  },
+  {
+   "id": 23,
+   "text": "S3",
+   "truth": "GAME",
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 24,
+   "text": "Costcos",
+   "truth": "ORG",
+   "note": "A store chain, tagged as a place",
+   "sampled_from": "model"
+  },
+  {
+   "id": 27,
+   "text": "Ratbag",
+   "truth": "ORG",
+   "note": "A game studio, tagged as a person",
+   "sampled_from": "model"
+  },
+  {
+   "id": 34,
+   "text": "No Fun",
+   "truth": null,
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 36,
+   "text": "H",
+   "truth": null,
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 48,
+   "text": "kinda",
+   "truth": null,
+   "note": "Slang for \"kind of\", tagged as a country or city",
+   "sampled_from": "model"
+  },
+  {
+   "id": 56,
+   "text": "USB",
+   "truth": null,
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 69,
+   "text": "Retro",
+   "truth": null,
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 78,
+   "text": "LOT",
+   "truth": null,
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 85,
+   "text": "Linux",
+   "truth": "PRODUCT",
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 91,
+   "text": "AC",
+   "truth": "GAME",
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 93,
+   "text": "LOVED",
+   "truth": null,
+   "note": "A shouted verb, tagged as an organization",
+   "sampled_from": "model"
+  },
+  {
+   "id": 96,
+   "text": "Heavensward",
+   "truth": "GAME",
+   "note": "A game expansion, tagged as a person",
+   "sampled_from": "model"
+  },
+  {
+   "id": 100,
+   "text": "FPS",
+   "truth": null,
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 105,
+   "text": "Luxor",
+   "truth": "GAME",
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 112,
+   "text": "SNES",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 113,
+   "text": "Tim Shafer",
+   "truth": "PERSON",
+   "note": "A real game designer",
+   "sampled_from": "model"
+  },
+  {
+   "id": 120,
+   "text": "FPS",
+   "truth": null,
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 127,
+   "text": "Gold Edition",
+   "truth": null,
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 131,
+   "text": "Synapse",
+   "truth": "PRODUCT",
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 135,
+   "text": "Elite Controller - I",
+   "truth": null,
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 138,
+   "text": "NC-17",
+   "truth": null,
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 141,
+   "text": "I.T.",
+   "truth": null,
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 149,
+   "text": "LOT",
+   "truth": null,
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 156,
+   "text": "WC-40376-0 Description",
+   "truth": null,
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 180,
+   "text": "Awesome",
+   "truth": null,
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 181,
+   "text": "G910",
+   "truth": "PRODUCT",
+   "note": "A Logitech keyboard model",
+   "sampled_from": "model"
+  },
+  {
+   "id": 187,
+   "text": "DLC",
+   "truth": null,
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 190,
+   "text": "Galaxian",
+   "truth": "GAME",
+   "note": "An arcade game, tagged as a person",
+   "sampled_from": "model"
+  },
+  {
+   "id": 197,
+   "text": "Harry",
+   "truth": "PERSON",
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 199,
+   "text": "Adobe Creative Cloud",
+   "truth": "PRODUCT",
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 200,
+   "text": "agatha christie",
+   "truth": "PERSON",
+   "note": "Found even without capital letters",
+   "sampled_from": "model"
+  },
+  {
+   "id": 203,
+   "text": "Joycon",
+   "truth": "PRODUCT",
+   "note": "A Switch controller, tagged as a country or city",
+   "sampled_from": "model"
+  },
+  {
+   "id": 207,
+   "text": "Totem Slots",
+   "truth": "GAME",
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 207,
+   "text": "Sun Catcher Slots",
+   "truth": "GAME",
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 207,
+   "text": "Joker",
+   "truth": null,
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 207,
+   "text": "Chess, Backgammon,",
+   "truth": null,
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 207,
+   "text": "Auld Lang Syne Solitaire",
+   "truth": "GAME",
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 222,
+   "text": "the Action Replay",
+   "truth": "PRODUCT",
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 223,
+   "text": "the Das 4 Keyboard",
+   "truth": "PRODUCT",
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 223,
+   "text": "Deck",
+   "truth": "PRODUCT",
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 223,
+   "text": "Mac",
+   "truth": "PRODUCT",
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 225,
+   "text": "RGB",
+   "truth": null,
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 236,
+   "text": "RGB",
+   "truth": null,
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 240,
+   "text": "USB",
+   "truth": null,
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 246,
+   "text": "LOL",
+   "truth": null,
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 256,
+   "text": "ac",
+   "truth": null,
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 267,
+   "text": "G933",
+   "truth": "PRODUCT",
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 270,
+   "text": "Playmobil",
+   "truth": "ORG",
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 276,
+   "text": "Keys",
+   "truth": null,
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 278,
+   "text": "Nexus",
+   "truth": "PRODUCT",
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 285,
+   "text": "GamePass",
+   "truth": "PRODUCT",
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 300,
+   "text": "the Mirai DX",
+   "truth": "PRODUCT",
+   "note": "",
+   "sampled_from": "model"
+  },
+  {
+   "id": 3,
+   "text": "Halo",
+   "truth": "GAME",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 14,
+   "text": "Amazon",
+   "truth": "BRAND",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 22,
+   "text": "Sega",
+   "truth": "BRAND",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 23,
+   "text": "SIMS",
+   "truth": "GAME",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 24,
+   "text": "Wii",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 39,
+   "text": "Wii",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 44,
+   "text": "Mario",
+   "truth": "GAME",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 52,
+   "text": "Resident Evil",
+   "truth": "GAME",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 59,
+   "text": "Xbox",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 68,
+   "text": "Wii",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 73,
+   "text": "lego",
+   "truth": "BRAND",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 75,
+   "text": "PC",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 81,
+   "text": "Modern Warfare",
+   "truth": "GAME",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 90,
+   "text": "PS3",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 93,
+   "text": "Xbox",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 93,
+   "text": "Switch",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 97,
+   "text": "Oculus Quest",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 99,
+   "text": "Microsoft",
+   "truth": "BRAND",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 103,
+   "text": "Xbox 360",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 115,
+   "text": "GameStop",
+   "truth": "BRAND",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 127,
+   "text": "Sony",
+   "truth": "BRAND",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 131,
+   "text": "Razer",
+   "truth": "BRAND",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 145,
+   "text": "Switch",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 153,
+   "text": "Nintendo Switch",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 157,
+   "text": "ps3",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 173,
+   "text": "Mario Kart",
+   "truth": "GAME",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 174,
+   "text": "XBOX",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 179,
+   "text": "Switch",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 181,
+   "text": "Amazon",
+   "truth": "BRAND",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 187,
+   "text": "PC",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 197,
+   "text": "PC",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 209,
+   "text": "3DS XL",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 219,
+   "text": "Xbox One",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 221,
+   "text": "steam",
+   "truth": null,
+   "note": "Matched \"steam\" inside \"steam deck\"",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 226,
+   "text": "amazon",
+   "truth": "BRAND",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 229,
+   "text": "Switch Lite",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 237,
+   "text": "donkey Kong",
+   "truth": "GAME",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 240,
+   "text": "PS4",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 256,
+   "text": "Thrustmaster",
+   "truth": "BRAND",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 258,
+   "text": "PC",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 265,
+   "text": "playstation",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 268,
+   "text": "astro",
+   "truth": "BRAND",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 278,
+   "text": "Skylanders",
+   "truth": "GAME",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 283,
+   "text": "PC",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 284,
+   "text": "Sims",
+   "truth": "GAME",
+   "note": "",
+   "sampled_from": "ruler"
+  },
+  {
+   "id": 288,
+   "text": "Xbox one",
+   "truth": "PLATFORM",
+   "note": "",
+   "sampled_from": "ruler"
+  }
+ ]
+}
