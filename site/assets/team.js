@@ -72,6 +72,35 @@
         el("td", {}, lib ? el("span", { class: `tag ${lib} sm` }, LIB[lib]) : "–"),
         el("td", { class: "left" }, el("div", { class: "chips" }, ids.filter((id) => byId[id]).map(chip))))))));
 
+    if (team.review) {
+      const r = team.review;
+      const lead = byId[r.coordinator];
+      $("#review").hidden = false;
+      $("#review-how").textContent =
+        `On ${r.date} ${lead ? `${lead.persona}, the ${lead.role},` : "the orchestrator"} ran a review round: ` +
+        `${r.reviews.length} experts worked in parallel, each read its knowledge folder first, and each reported what it checked, found and fixed.`;
+      $("#review-summary").textContent = r.summary;
+      const rank = { high: 0, medium: 1, low: 2, none: 3 };
+      $("#review-cards").replaceChildren(...r.reviews.map((rev) => {
+        const a = byId[rev.agent] || { persona: rev.agent, role: "", model: "sonnet" };
+        const findings = [...rev.findings].sort((x, y) => rank[x.severity] - rank[y.severity]);
+        return el("article", { class: `card agent m-${a.model}` },
+          el("div", { class: "agent-head" },
+            el("div", { class: "avatar", "aria-hidden": "true" }, a.persona[0]),
+            el("div", {}, el("h3", {}, a.persona), el("p", { class: "role" }, a.role)),
+            el("span", { class: `model m-${a.model}` }, a.model)),
+          el("p", { class: "role" }, `Read first: ${rev.knowledge_used.join(", ")}`),
+          el("h4", {}, `Checked (${rev.checked.length})`),
+          el("ul", { class: "rv" }, rev.checked.map((c) => el("li", {}, c))),
+          el("h4", {}, `Found (${findings.filter((f) => f.severity !== "none").length})`),
+          el("ul", { class: "rv" }, findings.map((f) => el("li", {},
+            el("span", { class: `sev sev-${f.severity}` }, f.severity === "none" ? "ok" : f.severity), " ", f.text,
+            f.file && el("code", {}, f.file)))),
+          el("h4", {}, `Fixed (${rev.fixed.length})`),
+          el("ul", { class: "rv" }, rev.fixed.length ? rev.fixed.map((c) => el("li", {}, c)) : el("li", {}, "Nothing needed fixing.")));
+      }));
+    }
+
     const cards = team.agents.map((a) => el("article", { class: `card agent m-${a.model}`, id: `agent-${a.id}`, "data-model": a.model },
       el("div", { class: "agent-head" },
         el("div", { class: "avatar", "aria-hidden": "true" }, a.persona[0]),

@@ -47,7 +47,9 @@
       <li><a href="https://www.nltk.org/" rel="noopener">NLTK home</a><span>The Natural Language Toolkit.</span></li>
       <li><a href="https://www.nltk.org/api/nltk.tokenize.html" rel="noopener">nltk.tokenize</a><span>word_tokenize and sent_tokenize, used to split every review.</span></li>
       <li><a href="https://www.nltk.org/api/nltk.sentiment.vader.html" rel="noopener">nltk.sentiment.vader</a><span>SentimentIntensityAnalyzer and polarity_scores, used for every sentiment score.</span></li>
-      <li><a href="https://github.com/cjhutto/vaderSentiment" rel="noopener">VADER project (Hutto and Gilbert)</a><span>Where the +0.05 and -0.05 cut-offs come from.</span></li>
+      <li><a href="https://github.com/cjhutto/vaderSentiment" rel="noopener">VADER project (Hutto and Gilbert)</a><span>The lexicon and rules VADER uses.</span></li>
+      <li><a href="https://ojs.aaai.org/index.php/ICWSM/article/view/14550" rel="noopener">Hutto and Gilbert (2014): the VADER paper</a><span>Where the +0.05 and -0.05 cut-offs come from. Cite this paper for VADER.</span></li>
+      <li><a href="https://pypi.org/project/nltk/" rel="noopener">nltk on PyPI</a><span>The NLTK package the build installs. The version is pinned in requirements.txt.</span></li>
       <li><a href="https://www.nltk.org/api/nltk.probability.html" rel="noopener">nltk.probability</a><span>FreqDist, used for the top words.</span></li>
       <li><a href="https://www.nltk.org/howto/collocations.html" rel="noopener">Collocations how-to</a><span>BigramCollocationFinder and the likelihood-ratio measure, used for key phrases.</span></li>
       <li><a href="https://www.nltk.org/howto/corpus.html" rel="noopener">Corpus readers how-to</a><span>The stopwords corpus.</span></li>
@@ -65,6 +67,8 @@
       <li><a href="https://spacy.io/usage/processing-pipelines" rel="noopener">Processing pipelines</a><span>Component order (the ruler sits before the statistical NER) and nlp.pipe.</span></li>
       <li><a href="https://spacy.io/usage/visualizers" rel="noopener">displaCy visualizers</a><span>The entity and dependency renders shown on the dashboard.</span></li>
       <li><a href="https://spacy.io/api/annotation" rel="noopener">Annotation specifications</a><span>What labels such as amod, nsubj and acomp mean.</span></li>
+      <li><a href="https://pypi.org/project/spacy/" rel="noopener">spacy on PyPI</a><span>The spaCy package the build installs. The version is pinned in requirements.txt.</span></li>
+      <li><a href="https://github.com/explosion/spacy-models/releases/tag/en_core_web_sm-3.8.0" rel="noopener">en_core_web_sm 3.8.0 release on GitHub</a><span>The model file the build installs. requirements.txt pins its sha256.</span></li>
     </ul>
   </section>
 
@@ -76,7 +80,10 @@
       <li><a href="https://pyodide.org/en/stable/usage/loading-packages.html" rel="noopener">Loading packages in Pyodide</a><span>loadPackage, used to install NLTK in the browser.</span></li>
       <li><a href="https://docs.netlify.com/build/configure-builds/file-based-configuration/" rel="noopener">Netlify file-based configuration</a><span>netlify.toml: build command, publish folder, environment.</span></li>
       <li><a href="https://docs.netlify.com/build/configure-builds/manage-dependencies/" rel="noopener">Netlify: manage build dependencies</a><span>How Netlify picks a Python version and installs requirements.txt.</span></li>
-      <li><a href="https://docs.netlify.com/build/functions/overview/" rel="noopener">Netlify Functions overview</a><span>Functions run JavaScript, TypeScript or Go, not Python.</span></li>
+      <li><a href="https://docs.netlify.com/build/functions/overview/" rel="noopener">Netlify Functions overview</a><span>Functions support JavaScript, TypeScript and Go. The docs list no Python runtime.</span></li>
+      <li><a href="https://docs.netlify.com/start/quickstarts/deploy-from-repository/" rel="noopener">Netlify: deploy from a Git repository</a><span>The steps the deploy section of the README follows.</span></li>
+      <li><a href="https://cdn.jsdelivr.net/pyodide/v314.0.8/full/pyodide.js" rel="noopener">Pyodide 314.0.8 on the jsDelivr CDN</a><span>The Pyodide file the live box loads. The version is pinned in site/assets/live.js.</span></li>
+      <li><a href="https://docs.pytest.org/en/stable/" rel="noopener">pytest documentation</a><span>The test runner. The version is pinned in requirements-dev.txt.</span></li>
     </ul>
   </section>
 
@@ -85,6 +92,7 @@
     <ul class="res-list">
       <li><a href="https://amazon-reviews-2023.github.io/" rel="noopener">Amazon Reviews 2023 (McAuley Lab, UC San Diego)</a><span>The source dataset. PixelPulse uses a 300-review sample from the Video Games category with user IDs removed.</span></li>
       <li><a href="https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023" rel="noopener">Dataset on Hugging Face</a><span>Where the raw Video_Games file was downloaded from.</span></li>
+      <li><a href="https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/review_categories/Video_Games.jsonl.gz" rel="noopener">Video_Games review file (.jsonl.gz)</a><span>The same raw Video Games file on the McAuley Lab's own server.</span></li>
       <li><a href="https://arxiv.org/abs/2403.03952" rel="noopener">Hou et al., 2024. Bridging Language and Items for Retrieval and Recommendation</a><span>The paper to cite for the dataset.</span></li>
     </ul>
   </section>
@@ -98,6 +106,15 @@
       <li><a href="https://github.com/sdksparton/NLPFinal/blob/main/docs/expert-roster.md" rel="noopener">Expert roster</a><span>The 13 roles and which skills they share.</span></li>
       <li><a href="https://github.com/sdksparton/NLPFinal/blob/main/docs/agent-brains.md" rel="noopener">Agent brains</a><span>Each agent's name, model and personality.</span></li>
       <li><a href="https://github.com/sdksparton/NLPFinal/tree/main/knowledge" rel="noopener">Knowledge folders</a><span>One folder of sourced notes per agent.</span></li>
+      <li><a href="https://github.com/sdksparton/NLPFinal/tree/main/.claude/agents" rel="noopener">Agent files (.claude/agents)</a><span>The 13 agent definitions the team page is built from.</span></li>
+    </ul>
+  </section>
+
+  <section class="panel">
+    <header><h2>Fonts</h2></header>
+    <ul class="res-list">
+      <li><a href="https://fonts.google.com/specimen/Silkscreen" rel="noopener">Silkscreen (Google Fonts)</a><span>Pixel font for the logo, tags and labels. Loaded from fonts.googleapis.com on every page.</span></li>
+      <li><a href="https://fonts.google.com/specimen/Space+Grotesk" rel="noopener">Space Grotesk (Google Fonts)</a><span>Body text font. Loaded from fonts.googleapis.com on every page.</span></li>
     </ul>
   </section>
 </main>

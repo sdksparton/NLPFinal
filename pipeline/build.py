@@ -392,9 +392,12 @@ def step_team() -> None:
         )
     if len(agents) < 2 or not any(a["id"] == "nltk-expert" for a in agents):
         sys.exit("[build] agent files are missing")
+    review_path = REPORTS / "team-review.json"
+    review = json.loads(review_path.read_text(encoding="utf-8")) if review_path.exists() else None
     write_json(
         DATA_OUT / "team.json",
         {
+            "review": review,
             "agents": agents,
             "skills": sorted(skills.values(), key=lambda s: (-len(s["agents"]), s["name"])),
             "totals": {

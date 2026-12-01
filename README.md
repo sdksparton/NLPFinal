@@ -42,10 +42,10 @@ Needs Python 3.13.
 
 ```bash
 python -m venv .venv
-.venv/Scripts/activate            # Windows.  Mac/Linux: source .venv/bin/activate
+.venv\Scripts\Activate.ps1        # Windows PowerShell. Mac/Linux: source .venv/bin/activate
 pip install -r requirements-dev.txt
 python pipeline/build.py          # runs NLTK and spaCy, writes site/data and site/py
-python -m pytest -q               # 27 tests
+python -m pytest -q               # runs the test suite
 python -m http.server 8000 --directory site
 ```
 
@@ -53,7 +53,7 @@ Open http://localhost:8000. Opening `index.html` as a file does not work, becaus
 
 ## Deploy on Netlify
 
-1. Go to app.netlify.com, then **Add new project → Import an existing project → GitHub**.
+1. Go to app.netlify.com, then **Add new project → Import a Git repository → GitHub**.
 2. Pick this repository.
 3. Do not change the build settings. Netlify reads them from `netlify.toml`: build command `python pipeline/build.py`, publish folder `site`, Python 3.13.
 4. Click **Deploy**. Netlify installs `requirements.txt`, runs the build and publishes the site.
@@ -64,7 +64,7 @@ Every push to `main` deploys again. No environment variables are needed.
 
 From `reports/build-report.md`, which the build rewrites every time. The discussion is in [reports/evaluation.md](reports/evaluation.md).
 
-- **NLTK VADER agrees with the star rating on 57% of reviews** (172 of 300), and on 70% when 3-star reviews are left out. It almost never says "neutral" and it leans positive.
+- **NLTK VADER agrees with the star rating on 57.3% of reviews** (172 of 300), and on 69.6% when 3-star reviews are left out. It almost never says "neutral" and it leans positive.
 - **spaCy's small model is right on about 1 in 5 entities** in game reviews (8 of 39 hand-checked, after a fix round; 8 of 55 before). It was trained on news and web text, so it tags game titles and hardware as people and organizations.
 - **The EntityRuler was right on 46 of 46** hand-checked entities. Adding domain rules matters more than the model here.
 

@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-30",
+  "coordinator": "orchestrator",
+  "summary": "Three parallel reviews found no markup-injection path; the build passes and 33 tests pass. The main open issue: entity 'after' precision is measured on the sample used to tune the fix.",
+  "reviews": [
+    {
+      "agent": "qa-engineer",
+      "knowledge_used": ["README.md", "test-checklist.md", "browser-smoke-tests.md", "pytest-basics.md"],
+      "checked": [
+        "Build and pytest run",
+        "site/index.html, site/team.html, site/resources.html",
+        "site/assets/app.js, live.js, team.js",
+        "Every innerHTML-style insertion and the published displaCy HTML/SVG",
+        "Ids, fetch paths, headings, lang, skip link, focus ring, reduced motion",
+        "No user or product ids in published JSON"
+      ],
+      "findings": [
+        {"severity": "none", "text": "No markup-injection path found: only two innerHTML uses, both for build-time displaCy output that escapes hostile text; review text uses createTextNode.", "file": "site/assets/app.js"},
+        {"severity": "low", "text": "The 'Which reviews' filter buttons lack aria-pressed, so screen readers cannot tell which one is selected.", "file": "site/index.html"},
+        {"severity": "low", "text": "The same filter buttons on the team page lack aria-pressed.", "file": "site/team.html"},
+        {"severity": "low", "text": "The live result box #live-out is not a live region, so screen readers hear 'Done.' but not the verdict.", "file": "site/assets/live.js"},
+        {"severity": "low", "text": "Inline style reads ENT_COLORS[t.label], which is undefined for an unknown label; cosmetic only.", "file": "site/assets/app.js"},
+        {"severity": "low", "text": "Two claude.ai artifact links may not be public; they were not opened.", "file": "site/resources.html"},
+        {"severity": "low", "text": "No browser smoke test was run, so contrast, the 360px layout, console errors and the live Pyodide box are unchecked.", "file": ""}
+      ],
+      "fixed": ["Added tests/test_markup_safety.py with 4 tests for displaCy escaping, allowed tags and no new innerHTML-style calls"]
+    },
+    {
+      "agent": "nlp-evaluator",
+      "knowledge_used": ["README.md", "evaluation-method.md", "ner-error-types.md", "vader-limits.md"],
+      "checked": [
+        "Every number in reports/evaluation.md against build-report.md and summary.json",
+        "README Results numbers against the same sources",
+        "Fairness of the sentiment and entity conclusions",
+        "How evaluate_ner counts before and after"
+      ],
+      "findings": [
+        {"severity": "high", "text": "The entity fix was tuned on the same gold sample it is measured on, so the 'after' model precision of 8/39 is in-sample and optimistic.", "file": "reports/evaluation.md"},
+        {"severity": "medium", "text": "The NER 'before' column keeps the new ruler patterns, so the ruler's one gold mistake drops out and the columns sum to 101 and 85, not 102.", "file": "pipeline/build.py"},
+        {"severity": "medium", "text": "README says the EntityRuler was right on 46 of 46 and that rules 'matter more' than the model; this is overstated because recall was never measured.", "file": "README.md"},
+        {"severity": "low", "text": "The 3-star mean compound was given as +0.23, but the source value is 0.2246 (+0.22), and the 2-star and 3-star means are level.", "file": "reports/evaluation.md"},
+        {"severity": "low", "text": "evaluation.md lacked neutral and negative per-class precision and recall, and did not say the VADER paper setup differs.", "file": "reports/evaluation.md"},
+        {"severity": "low", "text": "The README Results section does not say star ratings are a weak proxy or that 69.6% excludes 3-star reviews.", "file": "README.md"},
+        {"severity": "none", "text": "All other numbers match the build output, and errors are reported as well as wins.", "file": ""}
+      ],
+      "fixed": [
+        "Corrected the 3-star mean to +0.22 and the trend sentence",
+        "Added a per-class precision, recall and F1 table from build-report.md",
+        "Added a caveat that the VADER paper comparison uses a different setup",
+        "Added caveats on in-sample entity results, the before column and small samples"
+      ]
+    },
+    {
+      "agent": "technical-writer",
+      "knowledge_used": ["README.md", "readme-structure.md", "plain-language.md"],
+      "checked": [
+        "Every command in README.md and CLAUDE.md, by reading the files",
+        "Every path in README.md and CLAUDE.md",
+        "netlify.toml build command, publish folder and Python version",
+        "Every http(s) URL in the repo against site/resources.html"
+      ],
+      "findings": [
+        {"severity": "medium", "text": "The README venv activate line used the bash form, which does not work in PowerShell.", "file": "README.md"},
+        {"severity": "medium", "text": "The README stated '27 tests', a number not found in any build output.", "file": "README.md"},
+        {"severity": "medium", "text": "Resources was missing links: spaCy model release, PyPI pages, Pyodide CDN, VADER paper, Google Fonts, pytest, Netlify quickstart, raw dataset, agents folder.", "file": "site/resources.html"},
+        {"severity": "medium", "text": "The README claim that the dataset site states no licence is not supported by any knowledge note; the dataset-curator should check it.", "file": "README.md"},
+        {"severity": "low", "text": "The README rounded accuracy to 57% and 70%; the build report gives 57.3% and 69.6%.", "file": "README.md"},
+        {"severity": "low", "text": "Resources said Netlify Functions cannot run Python, which is stronger than the docs show.", "file": "site/resources.html"},
+        {"severity": "low", "text": "The README folder map omits data/raw/ and .nltk_data/.", "file": "README.md"},
+        {"severity": "low", "text": "The CLAUDE.md ownership table has no owner for team.html, team.js, build-report.md or data/raw/.", "file": "CLAUDE.md"}
+      ],
+      "fixed": [
+        "README: PowerShell activate line",
+        "README: removed the unsourced test count",
+        "README: accuracy given as 57.3% and 69.6%",
+        "README: updated the Netlify import label",
+        "resources.html: added 9 missing link groups and a Fonts panel",
+        "resources.html: reworded the Netlify Functions, VADER and Hugging Face lines"
+      ]
+    }
+  ]
+}

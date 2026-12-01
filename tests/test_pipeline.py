@@ -213,3 +213,11 @@ def test_team_page_is_linked_and_names_owners():
     assert index.count('class="owner"') == 7
     for agent in ("nltk-expert", "spacy-expert", "pyodide-engineer", "nlp-evaluator"):
         assert f"team.html#agent-{agent}" in index
+
+
+def test_team_review_is_published_as_reported():
+    team = json.loads((SITE / "data" / "team.json").read_text(encoding="utf-8"))
+    source = json.loads((ROOT / "reports" / "team-review.json").read_text(encoding="utf-8"))
+    assert team["review"] == source
+    ids = {a["id"] for a in team["agents"]}
+    assert source["coordinator"] in ids and {r["agent"] for r in source["reviews"]} <= ids
